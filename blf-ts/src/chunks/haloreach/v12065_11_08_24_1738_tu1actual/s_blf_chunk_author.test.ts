@@ -1,10 +1,10 @@
 import { c } from "@craftycodie/cstruct";
 import { describe, expect, it } from "vitest";
-import { search_for_chunk } from "../../../blf_chunk";
-import { write_blffile } from "../../../index";
-import { s_blf_chunk_end_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_end_of_file";
-import { s_blf_chunk_start_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_start_of_file";
-import { s_blf_chunk_author } from "./s_blf_chunk_author";
+import { search_for_chunk } from "../../../blf_chunk.js";
+import { write_blffile } from "../../../index.js";
+import { s_blf_chunk_end_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_end_of_file.js";
+import { s_blf_chunk_start_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_start_of_file.js";
+import { s_blf_chunk_author } from "./s_blf_chunk_author.js";
 
 describe("s_blf_chunk_author", () => {
   it("has a 0x44-byte body (big-endian)", () => {

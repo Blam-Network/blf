@@ -1,5 +1,5 @@
 import { c } from "@craftycodie/cstruct";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 /** Player model in a Halo 3 service record. */
 export enum PlayerModel {

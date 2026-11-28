@@ -3,9 +3,9 @@ import {
   c_bitstream_reader,
   c_bitstream_writer,
   e_bitstream_byte_order,
-} from "../../../../bitstream";
-import { runtime_data_decompress } from "../../../common/memory/data_compress";
-import { c_string_table, k_language_count } from "./string_table";
+} from "../../../../bitstream/index.js";
+import { runtime_data_decompress } from "../../../common/memory/data_compress.js";
+import { c_string_table, k_language_count } from "./string_table.js";
 
 const BE = e_bitstream_byte_order._bitstream_byte_order_big_endian;
 

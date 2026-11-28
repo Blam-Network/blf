@@ -3,10 +3,10 @@ import {
   c_bitstream_reader,
   c_bitstream_writer,
   e_bitstream_byte_order,
-} from "../../../bitstream";
-import { c_game_variant } from "../../../blam/haloreach/v09730_10_04_09_1309_omaha_delta/game/game_variant";
-import { BLFChunkBase, blf } from "../../../blf_chunk";
-import { BlfError } from "../../../error";
+} from "../../../bitstream/index.js";
+import { c_game_variant } from "../../../blam/haloreach/v09730_10_04_09_1309_omaha_delta/game/game_variant.js";
+import { BLFChunkBase, blf } from "../../../blf_chunk.js";
+import { BlfError } from "../../../error.js";
 
 /**
  * Reach matchmaking game variant chunk (`gvar` 38.1).

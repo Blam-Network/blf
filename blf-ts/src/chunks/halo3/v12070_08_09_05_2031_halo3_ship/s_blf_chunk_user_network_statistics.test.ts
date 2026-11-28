@@ -1,18 +1,18 @@
 import { describe, expect, it } from "vitest";
-import { find_chunk } from "../../../blf_chunk";
-import { s_blf_chunk_author } from "./s_blf_chunk_author";
+import { find_chunk } from "../../../blf_chunk.js";
+import { s_blf_chunk_author } from "./s_blf_chunk_author.js";
 import {
   build_hopper_statistics_file,
   s_blf_chunk_matchmaking_hopper_statistics,
-} from "./s_blf_chunk_matchmaking_hopper_statistics";
+} from "./s_blf_chunk_matchmaking_hopper_statistics.js";
 import {
   build_machine_file,
   s_blf_chunk_user_network_statistics,
-} from "./s_blf_chunk_user_network_statistics";
+} from "./s_blf_chunk_user_network_statistics.js";
 import {
   build_recent_players_file,
   s_blf_chunk_user_recent_players,
-} from "./s_blf_chunk_user_recent_players";
+} from "./s_blf_chunk_user_recent_players.js";
 
 // Expected bytes were produced by blf_lib (via @blam-network/blf_lsp) for the same inputs.
 const k_funs_1_1 =

@@ -1,15 +1,15 @@
 import { c } from "@craftycodie/cstruct";
 import { describe, expect, it } from "vitest";
-import { s_player_appearance } from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/game/players";
+import { s_player_appearance } from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/game/players.js";
 import {
   s_network_lsp_heartbeat_data,
   s_network_lsp_heartbeat_player_data,
   s_network_lsp_heartbeat_session_data,
   s_network_lsp_heartbeat_session_player_data,
-} from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/networking/logic/network_lsp_presence";
-import { getBlfChunkMeta } from "../../../blf_chunk";
+} from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/networking/logic/network_lsp_presence.js";
+import { getBlfChunkMeta } from "../../../blf_chunk.js";
 
-import { s_blf_chunk_network_lsp_heartbeat_data } from "./s_blf_chunk_network_lsp_heartbeat_data";
+import { s_blf_chunk_network_lsp_heartbeat_data } from "./s_blf_chunk_network_lsp_heartbeat_data.js";
 
 describe("s_blf_chunk_network_lsp_heartbeat_data", () => {
   it("is phbt 6.0 with a 0x667-byte body", () => {

@@ -1,6 +1,6 @@
 import { c } from "@craftycodie/cstruct";
-import { BLFChunkBase, blf } from "../../../blf_chunk";
-import { BlfError } from "../../../error";
+import { BLFChunkBase, blf } from "../../../blf_chunk.js";
+import { BlfError } from "../../../error.js";
 
 /** One queued file share download (`s_files_user_auto_download_queue_item`, 0x138 bytes). */
 export const s_files_user_auto_download_queue_item = c.struct({

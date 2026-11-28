@@ -1,15 +1,18 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
-import { type StaticArray, staticArray } from "../../../../types/static_array";
+} from "../../../../bitstream/index.js";
+import {
+  type StaticArray,
+  staticArray,
+} from "../../../../types/static_array.js";
 import {
   e_game_engine_team_options_designator_switch_type,
   e_multiplayer_team_designator,
   e_player_model_choice,
   k_game_variant_team_count,
-} from "../../v12065_11_08_24_1738_tu1actual/game/game_engine_default";
-import { c_string_table } from "../../v12065_11_08_24_1738_tu1actual/game/string_table";
+} from "../../v12065_11_08_24_1738_tu1actual/game/game_engine_default.js";
+import { c_string_table } from "../../v12065_11_08_24_1738_tu1actual/game/string_table.js";
 
 /**
  * Matches blf_lib omaha_delta/alpha `c_game_engine_team_options_team`

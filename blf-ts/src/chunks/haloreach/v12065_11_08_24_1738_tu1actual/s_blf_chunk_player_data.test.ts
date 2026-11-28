@@ -1,19 +1,19 @@
 import { c } from "@craftycodie/cstruct";
 import { describe, expect, it } from "vitest";
-import { find_chunk, getBlfChunkMeta } from "../../../blf_chunk";
-import { s_blf_chunk_player_data as s_blf_chunk_player_data_alpha } from "../v08516_10_02_19_1607_omaha_alpha/s_blf_chunk_player_data";
-import { s_blf_chunk_challenge_progress } from "./s_blf_chunk_challenge_progress";
+import { find_chunk, getBlfChunkMeta } from "../../../blf_chunk.js";
+import { s_blf_chunk_player_data as s_blf_chunk_player_data_alpha } from "../v08516_10_02_19_1607_omaha_alpha/s_blf_chunk_player_data.js";
+import { s_blf_chunk_challenge_progress } from "./s_blf_chunk_challenge_progress.js";
 import {
   s_blf_chunk_file_transfers,
   s_files_user_auto_download_queue_item,
-} from "./s_blf_chunk_file_transfers";
+} from "./s_blf_chunk_file_transfers.js";
 import {
   build_user_file,
   e_bungienet_user_flags,
   s_blf_chunk_player_data,
-} from "./s_blf_chunk_player_data";
-import { s_blf_chunk_service_record } from "./s_blf_chunk_service_record";
-import { s_blf_chunk_user_messaging_data } from "./s_blf_chunk_user_messaging_data";
+} from "./s_blf_chunk_player_data.js";
+import { s_blf_chunk_service_record } from "./s_blf_chunk_service_record.js";
+import { s_blf_chunk_user_messaging_data } from "./s_blf_chunk_user_messaging_data.js";
 
 const hex = (bytes: Uint8Array) => Buffer.from(bytes).toString("hex");
 

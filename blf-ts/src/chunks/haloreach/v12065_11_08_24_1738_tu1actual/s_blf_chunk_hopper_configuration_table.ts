@@ -4,14 +4,14 @@ import {
   c_bitstream_reader,
   c_bitstream_writer,
   e_bitstream_byte_order,
-} from "../../../bitstream";
-import { zlib_compress } from "../../../blam/common/memory/data_compress";
-import { BLFChunkBase, blf } from "../../../blf_chunk";
-import { write_blffile } from "../../../blffile";
+} from "../../../bitstream/index.js";
+import { zlib_compress } from "../../../blam/common/memory/data_compress.js";
+import { BLFChunkBase, blf } from "../../../blf_chunk.js";
+import { write_blffile } from "../../../blffile.js";
 
-import { BlfError } from "../../../error";
-import { s_blf_chunk_end_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_end_of_file";
-import { s_blf_chunk_start_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_start_of_file";
+import { BlfError } from "../../../error.js";
+import { s_blf_chunk_end_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_end_of_file.js";
+import { s_blf_chunk_start_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_start_of_file.js";
 
 /** Reach custom hopper category entry in `mhcf`. */
 export const s_game_hopper_custom_category = c.struct({

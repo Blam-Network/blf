@@ -1,7 +1,7 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
+} from "../../../../../bitstream/index.js";
 export class c_megalogamengine_map_permissions {
   m_except_map_ids: number[] = [];
   m_allow_by_default = false;

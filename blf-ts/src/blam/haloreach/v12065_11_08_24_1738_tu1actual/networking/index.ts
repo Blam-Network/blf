@@ -1,2 +1,2 @@
-export * from "./logic";
-export * from "./online";
+export * from "./logic/index.js";
+export * from "./online/index.js";

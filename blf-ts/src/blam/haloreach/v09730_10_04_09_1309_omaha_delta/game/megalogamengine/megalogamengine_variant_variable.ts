@@ -1,15 +1,15 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
-import { BlfError } from "../../../../../error";
+} from "../../../../../bitstream/index.js";
+import { BlfError } from "../../../../../error.js";
 import {
   c_custom_timer_reference,
   c_object_reference,
   c_player_reference,
   c_team_reference,
-} from "../../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_references";
-import { c_custom_variable_reference } from "./megalogamengine_custom_variable_reference";
+} from "../../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_references.js";
+import { c_custom_variable_reference } from "./megalogamengine_custom_variable_reference.js";
 
 function requireField<T>(value: T | undefined, message: string): T {
   if (value === undefined) {

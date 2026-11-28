@@ -1,12 +1,12 @@
 import { c } from "@craftycodie/cstruct";
 import { describe, expect, it } from "vitest";
-import { getBlfChunkMeta } from "../../../blf_chunk";
-import { s_blf_chunk_challenge_progress } from "./s_blf_chunk_challenge_progress";
+import { getBlfChunkMeta } from "../../../blf_chunk.js";
+import { s_blf_chunk_challenge_progress } from "./s_blf_chunk_challenge_progress.js";
 import {
   e_challenge_category,
   s_blf_chunk_challenge_state,
   s_challenge_state,
-} from "./s_blf_chunk_challenge_state";
+} from "./s_blf_chunk_challenge_state.js";
 
 describe("s_challenge_state", () => {
   it("is 28 bytes with -1 sentinels for unset overrides", () => {

@@ -2,11 +2,11 @@ import { CFieldType, c } from "@craftycodie/cstruct";
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
-import { class_union } from "../../memory/class_union";
-import { e_game_engine_timer_rate } from "../game_engine_enums";
-import { e_megalogamengine_hud_meter_input_type } from "./megalogamengine_hud_widgets";
-import { e_megalo_sound } from "./megalogamengine_sounds";
+} from "../../../../../bitstream/index.js";
+import { class_union } from "../../memory/class_union.js";
+import { e_game_engine_timer_rate } from "../game_engine_enums.js";
+import { e_megalogamengine_hud_meter_input_type } from "./megalogamengine_hud_widgets.js";
+import { e_megalo_sound } from "./megalogamengine_sounds.js";
 
 export enum e_weapon_pickup_priority {
   normal = 0,
@@ -293,17 +293,17 @@ import {
   object_reference_field,
   player_reference_field,
   team_reference_field,
-} from "./megalogamengine_references";
+} from "./megalogamengine_references.js";
 import {
   c_dynamic_string,
   c_player_filter_modifier,
   c_replaceable_token,
   e_replaceable_token_type,
-} from "./megalogamengine_text";
+} from "./megalogamengine_text.js";
 import {
   s_variant_variable,
   variant_variable_field,
-} from "./megalogamengine_variant_variable";
+} from "./megalogamengine_variant_variable.js";
 
 function team_or_player_target_field() {
   return class_union(

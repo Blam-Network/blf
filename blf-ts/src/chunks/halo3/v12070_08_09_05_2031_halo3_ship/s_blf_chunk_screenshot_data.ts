@@ -1,6 +1,6 @@
 import type { c } from "@craftycodie/cstruct";
-import { BLFChunkBase, blf } from "../../../blf_chunk";
-import { BlfError } from "../../../error";
+import { BLFChunkBase, blf } from "../../../blf_chunk.js";
+import { BlfError } from "../../../error.js";
 
 /** Halo 3 screenshot JPEG payload (`scnd` 1.1): BE `u32` length + JPEG bytes. */
 @blf.chunk("scnd", 1.1)

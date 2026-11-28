@@ -1,19 +1,19 @@
 import { c } from "@craftycodie/cstruct";
 import { describe, expect, it } from "vitest";
-import { s_blf_chunk_game_local_players } from "./s_blf_chunk_game_local_players";
-import { s_blf_chunk_game_results_events } from "./s_blf_chunk_game_results_events";
-import { s_blf_chunk_game_results_game_description } from "./s_blf_chunk_game_results_game_description";
-import { s_blf_chunk_game_results_machines } from "./s_blf_chunk_game_results_machines";
-import { s_blf_chunk_game_results_matchmaking_options } from "./s_blf_chunk_game_results_matchmaking_options";
-import { s_blf_chunk_game_results_player_statistics } from "./s_blf_chunk_game_results_player_statistics";
-import { s_blf_chunk_game_results_player_vs_ai_statistics } from "./s_blf_chunk_game_results_player_vs_ai_statistics";
-import { s_blf_chunk_game_results_player_vs_player_statistics } from "./s_blf_chunk_game_results_player_vs_player_statistics";
-import { s_blf_chunk_game_results_statistics } from "./s_blf_chunk_game_results_statistics";
-import { s_blf_chunk_game_results_team_statistics } from "./s_blf_chunk_game_results_team_statistics";
-import { s_blf_chunk_game_results_teams } from "./s_blf_chunk_game_results_teams";
-import { s_blf_chunk_local_info } from "./s_blf_chunk_local_info";
-import { s_blf_chunk_multiplayer_players } from "./s_blf_chunk_multiplayer_players";
-import { s_blf_chunk_network_banhammer_cheating_report } from "./s_blf_chunk_network_banhammer_cheating_report";
+import { s_blf_chunk_game_local_players } from "./s_blf_chunk_game_local_players.js";
+import { s_blf_chunk_game_results_events } from "./s_blf_chunk_game_results_events.js";
+import { s_blf_chunk_game_results_game_description } from "./s_blf_chunk_game_results_game_description.js";
+import { s_blf_chunk_game_results_machines } from "./s_blf_chunk_game_results_machines.js";
+import { s_blf_chunk_game_results_matchmaking_options } from "./s_blf_chunk_game_results_matchmaking_options.js";
+import { s_blf_chunk_game_results_player_statistics } from "./s_blf_chunk_game_results_player_statistics.js";
+import { s_blf_chunk_game_results_player_vs_ai_statistics } from "./s_blf_chunk_game_results_player_vs_ai_statistics.js";
+import { s_blf_chunk_game_results_player_vs_player_statistics } from "./s_blf_chunk_game_results_player_vs_player_statistics.js";
+import { s_blf_chunk_game_results_statistics } from "./s_blf_chunk_game_results_statistics.js";
+import { s_blf_chunk_game_results_team_statistics } from "./s_blf_chunk_game_results_team_statistics.js";
+import { s_blf_chunk_game_results_teams } from "./s_blf_chunk_game_results_teams.js";
+import { s_blf_chunk_local_info } from "./s_blf_chunk_local_info.js";
+import { s_blf_chunk_multiplayer_players } from "./s_blf_chunk_multiplayer_players.js";
+import { s_blf_chunk_network_banhammer_cheating_report } from "./s_blf_chunk_network_banhammer_cheating_report.js";
 
 const struct_chunks = [
   [s_blf_chunk_game_results_game_description, 0xfa68],

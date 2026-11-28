@@ -3,11 +3,11 @@ import {
   c_bitstream_reader,
   c_bitstream_writer,
   e_bitstream_byte_order,
-} from "../../../bitstream";
-import { security_calculate_hash } from "../../../blam/common/cache/security_functions";
-import { c_game_variant } from "../../../blam/haloreach_mcc/v_untracked_25_08_16_1352/game/game_variant";
-import { BLFChunkBase, blf } from "../../../blf_chunk";
-import { BlfError } from "../../../error";
+} from "../../../bitstream/index.js";
+import { security_calculate_hash } from "../../../blam/common/cache/security_functions.js";
+import { c_game_variant } from "../../../blam/haloreach_mcc/v_untracked_25_08_16_1352/game/game_variant.js";
+import { BLFChunkBase, blf } from "../../../blf_chunk.js";
+import { BlfError } from "../../../error.js";
 
 /** Gametype storage slot size (bytes). */
 export const variant_storage_capacity = 0x5000;

@@ -1,5 +1,5 @@
 import { c } from "@craftycodie/cstruct";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 /** Reach TU1 user nag message (`umsg` 1.0). */
 @blf.chunk("umsg", 1.0)

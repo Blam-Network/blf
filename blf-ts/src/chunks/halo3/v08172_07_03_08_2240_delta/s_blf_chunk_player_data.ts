@@ -1,5 +1,5 @@
 import { c } from "@craftycodie/cstruct";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 /** Halo 3 early player data (`fupd` 1.0), also used by the 06481 alpha. */
 @blf.chunk("fupd", 1.0)

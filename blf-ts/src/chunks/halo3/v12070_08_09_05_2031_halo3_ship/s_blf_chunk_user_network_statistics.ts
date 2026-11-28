@@ -1,9 +1,9 @@
 import { c } from "@craftycodie/cstruct";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
-import { write_blffile } from "../../../blffile";
-import { s_blf_chunk_author } from "./s_blf_chunk_author";
-import { s_blf_chunk_end_of_file } from "./s_blf_chunk_end_of_file";
-import { s_blf_chunk_start_of_file } from "./s_blf_chunk_start_of_file";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
+import { write_blffile } from "../../../blffile.js";
+import { s_blf_chunk_author } from "./s_blf_chunk_author.js";
+import { s_blf_chunk_end_of_file } from "./s_blf_chunk_end_of_file.js";
+import { s_blf_chunk_start_of_file } from "./s_blf_chunk_start_of_file.js";
 
 /** Per-session network quality history (0x20 bytes). */
 export const s_network_quality_session_statistics = c.struct({

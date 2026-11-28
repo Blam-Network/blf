@@ -1,5 +1,5 @@
 import { c } from "@craftycodie/cstruct";
-import { time32_t } from "../cseries/cseries_types";
+import { time32_t } from "../cseries/cseries_types.js";
 
 export const s_queried_player_global_statistics = c.struct({
   valid: c.u8().padAfter(3),

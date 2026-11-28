@@ -1,5 +1,5 @@
 import { c } from "@craftycodie/cstruct";
-import { blf, CStructBLFChunk } from "../../blf_chunk";
+import { blf, CStructBLFChunk } from "../../blf_chunk.js";
 
 @blf.chunk("_fsm", 1.1)
 export class s_blf_chunk_fileshare_metadata extends CStructBLFChunk(

@@ -3,16 +3,16 @@ import {
   integer_statistic,
   integer_statistic_array,
   s_real_point3d,
-} from "../memory/integer_statistic";
+} from "../memory/integer_statistic.js";
 import {
   c_player_profile_interface,
   s_network_social_preferences,
-} from "../saved_games/player_profile";
-import { game_variant_field } from "./game_variant";
+} from "../saved_games/player_profile.js";
+import { game_variant_field } from "./game_variant.js";
 import {
   s_player_configuration_from_client,
   s_player_configuration_from_host,
-} from "./players";
+} from "./players.js";
 
 export const k_maximum_players = 16;
 

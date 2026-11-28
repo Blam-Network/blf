@@ -4,100 +4,150 @@
   "description": "BLF chunk library for Halo (TypeScript)",
   "type": "module",
   "main": "./dist-cjs/index.js",
-  "types": "./dist/index.d.ts",
+  "types": "./dist-cjs/index.d.ts",
   "typesVersions": {
     "*": {
       "helpers": [
-        "./dist/helpers/index.d.ts"
+        "./dist-cjs/helpers/index.d.ts"
       ],
       "bitstream": [
-        "./dist/bitstream/index.d.ts"
+        "./dist-cjs/bitstream/index.d.ts"
       ],
       "haloreach/*": [
-        "./dist/versions/haloreach/*"
+        "./dist-cjs/versions/haloreach/*"
       ],
       "haloreach_mcc/*": [
-        "./dist/versions/haloreach_mcc/*"
+        "./dist-cjs/versions/haloreach_mcc/*"
       ],
       "halo3odst_mcc/*": [
-        "./dist/versions/halo3odst_mcc/*"
+        "./dist-cjs/versions/halo3odst_mcc/*"
       ],
       "mcc/*": [
-        "./dist/versions/mcc/*"
+        "./dist-cjs/versions/mcc/*"
       ],
       "halo3/*": [
-        "./dist/versions/halo3/*"
+        "./dist-cjs/versions/halo3/*"
       ],
       "halo3odst/*": [
-        "./dist/versions/halo3odst/*"
+        "./dist-cjs/versions/halo3odst/*"
       ],
       "destiny/*": [
-        "./dist/versions/destiny/*"
+        "./dist-cjs/versions/destiny/*"
       ],
       "halo4/*": [
-        "./dist/versions/halo4/*"
+        "./dist-cjs/versions/halo4/*"
       ]
     }
   },
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.js",
-      "require": "./dist-cjs/index.js",
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist-cjs/index.d.ts",
+        "default": "./dist-cjs/index.js"
+      },
       "default": "./dist/index.js"
     },
     "./helpers": {
-      "types": "./dist/helpers/index.d.ts",
-      "import": "./dist/helpers/index.js",
-      "require": "./dist-cjs/helpers/index.js",
+      "import": {
+        "types": "./dist/helpers/index.d.ts",
+        "default": "./dist/helpers/index.js"
+      },
+      "require": {
+        "types": "./dist-cjs/helpers/index.d.ts",
+        "default": "./dist-cjs/helpers/index.js"
+      },
       "default": "./dist/helpers/index.js"
     },
     "./haloreach/*": {
-      "types": "./dist/versions/haloreach/*.d.ts",
-      "import": "./dist/versions/haloreach/*.js",
-      "require": "./dist-cjs/versions/haloreach/*.js",
+      "import": {
+        "types": "./dist/versions/haloreach/*.d.ts",
+        "default": "./dist/versions/haloreach/*.js"
+      },
+      "require": {
+        "types": "./dist-cjs/versions/haloreach/*.d.ts",
+        "default": "./dist-cjs/versions/haloreach/*.js"
+      },
       "default": "./dist/versions/haloreach/*.js"
     },
     "./haloreach_mcc/*": {
-      "types": "./dist/versions/haloreach_mcc/*.d.ts",
-      "import": "./dist/versions/haloreach_mcc/*.js",
-      "require": "./dist-cjs/versions/haloreach_mcc/*.js",
+      "import": {
+        "types": "./dist/versions/haloreach_mcc/*.d.ts",
+        "default": "./dist/versions/haloreach_mcc/*.js"
+      },
+      "require": {
+        "types": "./dist-cjs/versions/haloreach_mcc/*.d.ts",
+        "default": "./dist-cjs/versions/haloreach_mcc/*.js"
+      },
       "default": "./dist/versions/haloreach_mcc/*.js"
     },
     "./halo3odst_mcc/*": {
-      "types": "./dist/versions/halo3odst_mcc/*.d.ts",
-      "import": "./dist/versions/halo3odst_mcc/*.js",
-      "require": "./dist-cjs/versions/halo3odst_mcc/*.js",
+      "import": {
+        "types": "./dist/versions/halo3odst_mcc/*.d.ts",
+        "default": "./dist/versions/halo3odst_mcc/*.js"
+      },
+      "require": {
+        "types": "./dist-cjs/versions/halo3odst_mcc/*.d.ts",
+        "default": "./dist-cjs/versions/halo3odst_mcc/*.js"
+      },
       "default": "./dist/versions/halo3odst_mcc/*.js"
     },
     "./mcc/*": {
-      "types": "./dist/versions/mcc/*.d.ts",
-      "import": "./dist/versions/mcc/*.js",
-      "require": "./dist-cjs/versions/mcc/*.js",
+      "import": {
+        "types": "./dist/versions/mcc/*.d.ts",
+        "default": "./dist/versions/mcc/*.js"
+      },
+      "require": {
+        "types": "./dist-cjs/versions/mcc/*.d.ts",
+        "default": "./dist-cjs/versions/mcc/*.js"
+      },
       "default": "./dist/versions/mcc/*.js"
     },
     "./halo3/*": {
-      "types": "./dist/versions/halo3/*.d.ts",
-      "import": "./dist/versions/halo3/*.js",
-      "require": "./dist-cjs/versions/halo3/*.js",
+      "import": {
+        "types": "./dist/versions/halo3/*.d.ts",
+        "default": "./dist/versions/halo3/*.js"
+      },
+      "require": {
+        "types": "./dist-cjs/versions/halo3/*.d.ts",
+        "default": "./dist-cjs/versions/halo3/*.js"
+      },
       "default": "./dist/versions/halo3/*.js"
     },
     "./halo3odst/*": {
-      "types": "./dist/versions/halo3odst/*.d.ts",
-      "import": "./dist/versions/halo3odst/*.js",
-      "require": "./dist-cjs/versions/halo3odst/*.js",
+      "import": {
+        "types": "./dist/versions/halo3odst/*.d.ts",
+        "default": "./dist/versions/halo3odst/*.js"
+      },
+      "require": {
+        "types": "./dist-cjs/versions/halo3odst/*.d.ts",
+        "default": "./dist-cjs/versions/halo3odst/*.js"
+      },
       "default": "./dist/versions/halo3odst/*.js"
     },
     "./destiny/*": {
-      "types": "./dist/versions/destiny/*.d.ts",
-      "import": "./dist/versions/destiny/*.js",
-      "require": "./dist-cjs/versions/destiny/*.js",
+      "import": {
+        "types": "./dist/versions/destiny/*.d.ts",
+        "default": "./dist/versions/destiny/*.js"
+      },
+      "require": {
+        "types": "./dist-cjs/versions/destiny/*.d.ts",
+        "default": "./dist-cjs/versions/destiny/*.js"
+      },
       "default": "./dist/versions/destiny/*.js"
     },
     "./halo4/*": {
-      "types": "./dist/versions/halo4/*.d.ts",
-      "import": "./dist/versions/halo4/*.js",
-      "require": "./dist-cjs/versions/halo4/*.js",
+      "import": {
+        "types": "./dist/versions/halo4/*.d.ts",
+        "default": "./dist/versions/halo4/*.js"
+      },
+      "require": {
+        "types": "./dist-cjs/versions/halo4/*.d.ts",
+        "default": "./dist-cjs/versions/halo4/*.js"
+      },
       "default": "./dist/versions/halo4/*.js"
     }
   },
@@ -115,11 +165,13 @@
     "docs": "vitepress dev docs",
     "docs:build": "vitepress build docs",
     "docs:preview": "vitepress preview docs",
-    "validate": "npm run check && npm run test && npm run typecheck && npm run docs:build",
+    "validate": "npm run check && npm run test && npm run typecheck && npm run build && npm run lint:package && npm run docs:build",
     "release": "node scripts/release.mjs",
     "prepack": "npm run build",
     "predocs": "npm run docs:gen",
-    "predocs:build": "npm run docs:gen"
+    "predocs:build": "npm run docs:gen",
+    "lint:package": "publint --strict && node scripts/attw.mjs",
+    "version": "node scripts/write-version.mjs && git add src/version.ts"
   },
   "repository": {
     "type": "git",
@@ -139,6 +191,9 @@
     "destiny"
   ],
   "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
   "publishConfig": {
     "access": "public"
   },
@@ -148,10 +203,12 @@
     "pako": "^2.1.0"
   },
   "devDependencies": {
+    "@arethetypeswrong/cli": "^0.18.5",
     "@biomejs/biome": "2.4.15",
     "@swc/core": "^1.15.33",
     "@types/node": "^22",
     "@types/pako": "^2.0.3",
+    "publint": "^0.3.25",
     "typescript": "^5",
     "ultracite": "7.7.0",
     "unplugin-swc": "^1.5.9",

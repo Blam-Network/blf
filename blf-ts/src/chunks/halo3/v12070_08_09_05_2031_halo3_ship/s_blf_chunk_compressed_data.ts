@@ -1,6 +1,6 @@
 import type { c } from "@craftycodie/cstruct";
 import { inflate } from "pako";
-import { zlib_compress } from "../../../blam/common/memory/data_compress";
+import { zlib_compress } from "../../../blam/common/memory/data_compress.js";
 import {
   type BLFChunk,
   BLFChunkBase,
@@ -9,8 +9,8 @@ import {
   createBlfChunk,
   find_chunk,
   getBlfChunkMeta,
-} from "../../../blf_chunk";
-import { BlfError } from "../../../error";
+} from "../../../blf_chunk.js";
+import { BlfError } from "../../../error.js";
 
 /**
  * Halo 3 `_cmp` (1.1): zlib-compressed wrapper around another BLF chunk.

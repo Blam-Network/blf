@@ -1,8 +1,8 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
-import { c_player_traits } from "./game_engine_player_traits";
+} from "../../../../bitstream/index.js";
+import { c_player_traits } from "./game_engine_player_traits.js";
 export class s_player_trait_option {
   m_name_string_index = 0;
   m_description_string_index = 0;

@@ -1,27 +1,27 @@
-import { bigFlagsFromWords } from "./big_bitfield";
+import { bigFlagsFromWords } from "./big_bitfield.js";
 import {
   type BitfieldFields,
   type BitfieldOf,
   bitfieldFromRaw,
-} from "./bitfield";
+} from "./bitfield.js";
 import {
   type EnumNumber,
   enumMemberFromWireIndex,
   type NumericEnum,
-} from "./enum";
+} from "./enum.js";
 import {
   e_bitstream_byte_fill_direction,
   e_bitstream_byte_order,
   e_bitstream_state,
-} from "./enums";
-import { assert_ok, BitstreamError } from "./errors";
+} from "./enums.js";
+import { assert_ok, BitstreamError } from "./errors.js";
 import {
   angle_to_axes_internal as angle_to_axes,
   axes_compute_reference_internal as axes_compute_reference,
   axes_to_angle_internal as axes_to_angle,
   dequantize_real,
   type real_vector3d,
-} from "./math";
+} from "./math.js";
 
 const {
   _bitstream_byte_fill_direction_msb_to_lsb,

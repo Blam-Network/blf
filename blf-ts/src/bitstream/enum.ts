@@ -1,4 +1,4 @@
-import { BitstreamError } from "./errors";
+import { BitstreamError } from "./errors.js";
 
 /** TypeScript numeric enum object passed to {@link c_bitstream_reader.read_enum}. */
 export type NumericEnum = Record<string, number | string>;

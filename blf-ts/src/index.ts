@@ -1,5 +1,5 @@
-export * as bitstream from "./bitstream";
-export * from "./blam/common";
+export * as bitstream from "./bitstream/index.js";
+export * from "./blam/common/index.js";
 
 export {
   type BLFChunk,
@@ -13,12 +13,12 @@ export {
   getBlfChunkMeta,
   type IBLFChunk,
   search_for_chunk,
-} from "./blf_chunk";
-export { write_blffile } from "./blffile";
-export { BlfError } from "./error";
-export { read_blffile } from "./read_blffile";
+} from "./blf_chunk.js";
+export { write_blffile } from "./blffile.js";
+export { BlfError } from "./error.js";
+export { read_blffile } from "./read_blffile.js";
 export {
   blf_header_from_version_float,
   create_blf_header,
   s_blf_header,
-} from "./s_blf_header";
+} from "./s_blf_header.js";

@@ -6,7 +6,7 @@ import {
   s_content_item_game_variant_metadata,
   s_content_item_history,
   s_content_item_matchmaking_metadata,
-} from "../../../saved_games/saved_game_files";
+} from "../../../saved_games/saved_game_files.js";
 
 /** Reach TU1 fileshare file summary (32 bytes). */
 export const s_online_file_general_metadata = c.struct({

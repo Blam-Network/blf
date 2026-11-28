@@ -1,11 +1,11 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
-import { e_game_engine_timer_rate } from "../../../v12065_11_08_24_1738_tu1actual/game/game_engine_enums";
-import { e_weapon_pickup_priority } from "../../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_actions";
-import { e_megalogamengine_hud_meter_input_type } from "../../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_hud_widgets";
-import { e_megalo_sound } from "./megalogamengine_sounds";
+} from "../../../../../bitstream/index.js";
+import { e_game_engine_timer_rate } from "../../../v12065_11_08_24_1738_tu1actual/game/game_engine_enums.js";
+import { e_weapon_pickup_priority } from "../../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_actions.js";
+import { e_megalogamengine_hud_meter_input_type } from "../../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_hud_widgets.js";
+import { e_megalo_sound } from "./megalogamengine_sounds.js";
 /** Matches `e_action_team_or_player_target` in blf_lib `megalogamengine_actions.rs`. */
 export enum e_action_team_or_player_target {
   team = 0,
@@ -223,14 +223,14 @@ export class e_fireteam_filter_flags {
   }
 }
 
-import { c_object_type_reference } from "../../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_references";
-import { c_custom_timer_reference } from "./megalogamengine_custom_timer_reference";
-import { c_custom_variable_reference } from "./megalogamengine_custom_variable_reference";
-import { c_object_reference } from "./megalogamengine_object_reference";
-import { c_player_reference } from "./megalogamengine_player_reference";
-import { c_team_reference } from "./megalogamengine_team_reference";
-import { c_dynamic_string } from "./megalogamengine_text";
-import { s_variant_variable } from "./megalogamengine_variant_variable";
+import { c_object_type_reference } from "../../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_references.js";
+import { c_custom_timer_reference } from "./megalogamengine_custom_timer_reference.js";
+import { c_custom_variable_reference } from "./megalogamengine_custom_variable_reference.js";
+import { c_object_reference } from "./megalogamengine_object_reference.js";
+import { c_player_reference } from "./megalogamengine_player_reference.js";
+import { c_team_reference } from "./megalogamengine_team_reference.js";
+import { c_dynamic_string } from "./megalogamengine_text.js";
+import { s_variant_variable } from "./megalogamengine_variant_variable.js";
 
 /** Matches `e_boundary_shape` in blf_lib `scenario_map_variant.rs`. */
 enum e_boundary_shape {

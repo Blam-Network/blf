@@ -1,6 +1,6 @@
-import type { BitfieldFields, BitfieldOf } from "./bitfield";
-import type { c_bitstream_reader } from "./reader";
-import type { c_bitstream_writer } from "./writer";
+import type { BitfieldFields, BitfieldOf } from "./bitfield.js";
+import type { c_bitstream_reader } from "./reader.js";
+import type { c_bitstream_writer } from "./writer.js";
 
 function lastWordMask(bitCount: number): number {
   const remainder = bitCount % 32;

@@ -1,7 +1,7 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
+} from "../../../../../bitstream/index.js";
 
 /** Halo 4 string-table index bits for MaxStrings=148. */
 const k_string_index_bits = 8;

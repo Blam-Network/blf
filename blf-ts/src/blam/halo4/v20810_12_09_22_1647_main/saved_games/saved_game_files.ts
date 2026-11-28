@@ -2,7 +2,7 @@ import { c } from "@craftycodie/cstruct";
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
+} from "../../../../bitstream/index.js";
 
 export enum e_file_type {
   Screenshot = 2,

@@ -1,10 +1,10 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
-import { BlfError } from "../../../../error";
-import { c_game_engine_base_variant } from "./game_engine_default";
-import { c_game_engine_survival_variant } from "./game_engine_survival";
+} from "../../../../bitstream/index.js";
+import { BlfError } from "../../../../error.js";
+import { c_game_engine_base_variant } from "./game_engine_default.js";
+import { c_game_engine_survival_variant } from "./game_engine_survival.js";
 
 export enum e_game_engine {
   none = 0,

@@ -1,10 +1,10 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
-import { e_megalo_sound } from "../../../../haloreach/v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_sounds";
-import { e_game_engine_timer_rate } from "../game_engine_enums";
-import { e_megalogamengine_hud_meter_input_type } from "./megalogamengine_hud_widgets";
+} from "../../../../../bitstream/index.js";
+import { e_megalo_sound } from "../../../../haloreach/v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_sounds.js";
+import { e_game_engine_timer_rate } from "../game_engine_enums.js";
+import { e_megalogamengine_hud_meter_input_type } from "./megalogamengine_hud_widgets.js";
 
 export { e_megalo_sound };
 
@@ -345,12 +345,12 @@ import {
   c_object_type_reference,
   c_player_reference,
   c_team_reference,
-} from "./megalogamengine_references";
+} from "./megalogamengine_references.js";
 import {
   c_dynamic_string,
   c_player_filter_modifier,
-} from "./megalogamengine_text";
-import { s_variant_variable } from "./megalogamengine_variant_variable";
+} from "./megalogamengine_text.js";
+import { s_variant_variable } from "./megalogamengine_variant_variable.js";
 
 /** Matches `e_boundary_shape` in blf_lib `scenario_map_variant.rs`. */
 enum e_boundary_shape {

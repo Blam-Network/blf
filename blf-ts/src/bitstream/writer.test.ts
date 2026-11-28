@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { e_bitstream_byte_order } from "./enums";
-import { c_bitstream_reader } from "./reader";
-import { c_bitstream_writer } from "./writer";
+import { e_bitstream_byte_order } from "./enums.js";
+import { c_bitstream_reader } from "./reader.js";
+import { c_bitstream_writer } from "./writer.js";
 
 function write_then_read(
   writer: c_bitstream_writer,

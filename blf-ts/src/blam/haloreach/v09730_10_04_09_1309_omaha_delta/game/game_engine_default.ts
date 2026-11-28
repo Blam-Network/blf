@@ -1,13 +1,13 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
+} from "../../../../bitstream/index.js";
 
 import {
   c_game_engine_social_options,
   e_map_override_option_flags,
   e_team_scoring_method,
-} from "../../v12065_11_08_24_1738_tu1actual/game/game_engine_default";
+} from "../../v12065_11_08_24_1738_tu1actual/game/game_engine_default.js";
 import {
   content_item_metadata_decode,
   content_item_metadata_encode,
@@ -16,13 +16,13 @@ import {
   s_content_item_general_metadata,
   s_content_item_history,
   s_content_item_metadata,
-} from "../saved_games/saved_game_files";
-import { c_player_traits } from "./game_engine_player_traits";
-import { c_game_engine_team_options } from "./game_engine_team";
+} from "../saved_games/saved_game_files.js";
+import { c_player_traits } from "./game_engine_player_traits.js";
+import { c_game_engine_team_options } from "./game_engine_team.js";
 import {
   c_game_engine_miscellaneous_options,
   c_game_engine_respawn_options,
-} from "./game_engine_traits";
+} from "./game_engine_traits.js";
 
 export {
   c_game_engine_social_options,
@@ -34,11 +34,11 @@ export {
   e_team_changing_type,
   e_team_scoring_method,
   k_game_variant_team_count,
-} from "../../v12065_11_08_24_1738_tu1actual/game/game_engine_default";
+} from "../../v12065_11_08_24_1738_tu1actual/game/game_engine_default.js";
 export {
   c_game_engine_team_options,
   c_game_engine_team_options_team,
-} from "./game_engine_team";
+} from "./game_engine_team.js";
 
 /** Matches blf_lib omaha_delta `c_game_engine_map_override_options`. */
 export class c_game_engine_map_override_options {

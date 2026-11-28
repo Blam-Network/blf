@@ -1,4 +1,4 @@
-import type { real_rectangle3d } from "../math/real_types";
+import type { real_rectangle3d } from "../math/real_types.js";
 
 const k_world_units_to_inches = 10 * 12;
 const k_inches_to_world_units = 1 / k_world_units_to_inches;

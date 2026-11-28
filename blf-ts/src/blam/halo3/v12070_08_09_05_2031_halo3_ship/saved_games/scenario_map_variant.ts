@@ -3,8 +3,8 @@ import {
   real_point3d,
   real_rectangle3d,
   real_vector3d,
-} from "../../../common/math/real_math";
-import { s_content_item_metadata } from "./saved_game_files";
+} from "../../../common/math/real_math.js";
+import { s_content_item_metadata } from "./saved_game_files.js";
 
 export const k_object_type_count = 14;
 export const k_maximum_variant_objects = 640;

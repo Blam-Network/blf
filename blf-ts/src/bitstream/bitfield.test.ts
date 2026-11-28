@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { bitfieldFromRaw, bitfieldToRaw } from "./bitfield";
+import { bitfieldFromRaw, bitfieldToRaw } from "./bitfield.js";
 
 const fields = ["object_type", "team", "user_data"] as const;
 

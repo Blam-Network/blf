@@ -1,7 +1,7 @@
 import { c } from "@craftycodie/cstruct";
-import { c_map_variant } from "../saved_games/scenario_map_variant";
-import { c_game_variant } from "./game_engine_variant";
-import { s_player_configuration } from "./players";
+import { c_map_variant } from "../saved_games/scenario_map_variant.js";
+import { c_game_variant } from "./game_engine_variant.js";
+import { s_player_configuration } from "./players.js";
 
 export const k_maximum_players = 16;
 export const k_maximum_machines = 16;

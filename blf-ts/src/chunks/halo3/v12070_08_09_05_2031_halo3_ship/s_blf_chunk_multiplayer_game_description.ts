@@ -1,7 +1,7 @@
 import { c } from "@craftycodie/cstruct";
-import { time32_t } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/cseries/cseries_types";
-import { s_scenario_path } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/game_options";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { time32_t } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/cseries/cseries_types.js";
+import { s_scenario_path } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/game_options.js";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 export { s_scenario_path };
 

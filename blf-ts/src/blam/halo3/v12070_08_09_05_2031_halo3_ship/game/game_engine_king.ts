@@ -1,5 +1,5 @@
 import { c } from "@craftycodie/cstruct";
-import { c_player_traits } from "./game_engine_player_traits";
+import { c_player_traits } from "./game_engine_player_traits.js";
 
 export const c_game_engine_king_variant = c.struct({
   m_variant_flags: c.u32(),

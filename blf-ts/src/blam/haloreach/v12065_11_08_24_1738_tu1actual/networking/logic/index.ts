@@ -1,1 +1,1 @@
-export * from "./network_lsp_presence";
+export * from "./network_lsp_presence.js";

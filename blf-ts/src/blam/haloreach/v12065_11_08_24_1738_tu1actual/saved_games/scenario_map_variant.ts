@@ -1,28 +1,28 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
+} from "../../../../bitstream/index.js";
 import {
   type real_vector3d,
   real_vector3d_default,
-} from "../../../../bitstream/math";
+} from "../../../../bitstream/math.js";
 
-import { BlfError } from "../../../../error";
+import { BlfError } from "../../../../error.js";
 import type {
   real_point3d,
   real_rectangle3d,
-} from "../../../common/math/real_types";
+} from "../../../common/math/real_types.js";
 import {
   point_in_rectangle3d,
   real_point3d_default,
   real_rectangle3d_default,
-} from "../../../common/math/real_types";
-import { c_single_language_string_table } from "../game/string_table";
-import { read_axes, write_axes } from "../memory/bitstream_extensions";
+} from "../../../common/math/real_types.js";
+import { c_single_language_string_table } from "../game/string_table.js";
+import { read_axes, write_axes } from "../memory/bitstream_extensions.js";
 import {
   simulation_read_position,
   simulation_write_position,
-} from "../simulation/simulation_encoding";
+} from "../simulation/simulation_encoding.js";
 import {
   content_item_metadata_decode,
   content_item_metadata_encode,
@@ -30,7 +30,7 @@ import {
   s_content_item_general_metadata,
   s_content_item_history,
   s_content_item_metadata,
-} from "./saved_game_files";
+} from "./saved_game_files.js";
 
 export const k_maximum_variant_objects = 651;
 export const k_maximum_variant_quotas = 256;

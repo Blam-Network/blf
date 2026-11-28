@@ -1,7 +1,7 @@
 import { c } from "@craftycodie/cstruct";
-import { shifted_i16 } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/cseries/cseries_types";
-import { k_maximum_players } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/game_options";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { shifted_i16 } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/cseries/cseries_types.js";
+import { k_maximum_players } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/game_options.js";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 // Each 16-bit statistic is read as `raw >> 1`, as in blf_lib.
 

@@ -1,7 +1,7 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
+} from "../../../../bitstream/index.js";
 
 export class s_content_item_metadata {
   unique_id = 0n;

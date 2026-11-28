@@ -3,10 +3,10 @@ import {
   c_bitstream_reader,
   c_bitstream_writer,
   e_bitstream_byte_order,
-} from "../../../bitstream";
-import { s_online_file_summary_listing_entry } from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/networking/online/files/online_file_summary_listing";
-import { BLFChunkBase, blf } from "../../../blf_chunk";
-import { BlfError } from "../../../error";
+} from "../../../bitstream/index.js";
+import { s_online_file_summary_listing_entry } from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/networking/online/files/online_file_summary_listing.js";
+import { BLFChunkBase, blf } from "../../../blf_chunk.js";
+import { BlfError } from "../../../error.js";
 
 /** Reach online file summary chunk (`finf` 1.0). */
 @blf.chunk("finf", 1.0)

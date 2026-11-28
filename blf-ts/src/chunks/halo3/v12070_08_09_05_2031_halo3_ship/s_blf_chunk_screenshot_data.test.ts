@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { s_blf_chunk_screenshot_data } from "./s_blf_chunk_screenshot_data";
+import { s_blf_chunk_screenshot_data } from "./s_blf_chunk_screenshot_data.js";
 
 describe("s_blf_chunk_screenshot_data", () => {
   it("round-trips jpeg bytes", () => {

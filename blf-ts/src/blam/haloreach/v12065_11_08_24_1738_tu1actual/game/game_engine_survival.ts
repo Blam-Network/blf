@@ -2,13 +2,13 @@ import { c } from "@craftycodie/cstruct";
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
+} from "../../../../bitstream/index.js";
 import {
   c_game_engine_base_variant,
   c_game_engine_respawn_options,
-} from "./game_engine_default";
-import { e_survival_variant_flags } from "./game_engine_enums";
-import { c_player_traits } from "./game_engine_player_traits";
+} from "./game_engine_default.js";
+import { e_survival_variant_flags } from "./game_engine_enums.js";
+import { c_player_traits } from "./game_engine_player_traits.js";
 @c.class()
 export class c_ai_traits {
   @c.field(c.u8())

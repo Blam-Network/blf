@@ -1,8 +1,8 @@
 import { c } from "@craftycodie/cstruct";
 import { describe, expect, it } from "vitest";
-import { s_network_lsp_heartbeat_response_data } from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/networking/logic/network_lsp_presence";
-import { getBlfChunkMeta } from "../../../blf_chunk";
-import { s_blf_chunk_player_heartbeat_response } from "./s_blf_chunk_player_heartbeat_response";
+import { s_network_lsp_heartbeat_response_data } from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/networking/logic/network_lsp_presence.js";
+import { getBlfChunkMeta } from "../../../blf_chunk.js";
+import { s_blf_chunk_player_heartbeat_response } from "./s_blf_chunk_player_heartbeat_response.js";
 
 describe("s_blf_chunk_player_heartbeat_response", () => {
   it("is phbr 2.1 with a 0x93-byte body", () => {

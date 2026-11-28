@@ -1,14 +1,14 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { reach_12065_oddball_fixture } from "../../../../tests/fixtures/paths";
-import { e_game_engine_type } from "../../../blam/haloreach_mcc/v_untracked_25_08_16_1352/game/game_variant";
-import { search_for_chunk } from "../../../blf_chunk";
-import { BlfError } from "../../../error";
-import { write_blffile } from "../../../index";
-import { s_blf_chunk_end_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_end_of_file";
-import { s_blf_chunk_start_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_start_of_file";
-import { s_blf_chunk_game_variant } from "./s_blf_chunk_game_variant";
-import { s_blf_chunk_packed_game_variant } from "./s_blf_chunk_packed_game_variant";
+import { reach_12065_oddball_fixture } from "../../../../tests/fixtures/paths.js";
+import { e_game_engine_type } from "../../../blam/haloreach_mcc/v_untracked_25_08_16_1352/game/game_variant.js";
+import { search_for_chunk } from "../../../blf_chunk.js";
+import { BlfError } from "../../../error.js";
+import { write_blffile } from "../../../index.js";
+import { s_blf_chunk_end_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_end_of_file.js";
+import { s_blf_chunk_start_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_start_of_file.js";
+import { s_blf_chunk_game_variant } from "./s_blf_chunk_game_variant.js";
+import { s_blf_chunk_packed_game_variant } from "./s_blf_chunk_packed_game_variant.js";
 
 function extract_mpvr_gametype_payload(
   mpvr: s_blf_chunk_game_variant

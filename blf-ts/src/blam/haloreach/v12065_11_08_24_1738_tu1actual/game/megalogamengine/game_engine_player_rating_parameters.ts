@@ -2,7 +2,7 @@ import { c } from "@craftycodie/cstruct";
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
+} from "../../../../../bitstream/index.js";
 @c.class()
 export class s_game_engine_player_rating_parameters {
   @c.field(c.f32())

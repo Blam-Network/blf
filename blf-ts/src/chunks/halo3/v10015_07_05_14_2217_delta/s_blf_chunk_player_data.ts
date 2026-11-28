@@ -1,5 +1,5 @@
 import { c } from "@craftycodie/cstruct";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 /** Halo 3 delta player data (`fupd` 2.0). No `bungie_user_role` yet. */
 @blf.chunk("fupd", 2.0)

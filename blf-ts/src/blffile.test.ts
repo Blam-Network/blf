@@ -1,13 +1,13 @@
 import { c } from "@craftycodie/cstruct";
 import { describe, expect, it } from "vitest";
-import { BLFChunkBase, blf, search_for_chunk } from "./blf_chunk";
-import { s_blf_chunk_end_of_file } from "./chunks/halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_end_of_file";
+import { BLFChunkBase, blf, search_for_chunk } from "./blf_chunk.js";
+import { s_blf_chunk_end_of_file } from "./chunks/halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_end_of_file.js";
 import {
   e_byte_order_mark,
   s_blf_chunk_start_of_file,
-} from "./chunks/halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_start_of_file";
-import { write_blffile } from "./index";
-import { s_blf_header } from "./s_blf_header";
+} from "./chunks/halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_start_of_file.js";
+import { write_blffile } from "./index.js";
+import { s_blf_header } from "./s_blf_header.js";
 
 @blf.chunk("test", 1.0)
 class s_blf_chunk_test_stub extends BLFChunkBase {

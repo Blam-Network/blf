@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { c_game_engine_slayer_variant } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/game_engine_slayer";
-import { s_blf_chunk_map_variant } from "./s_blf_chunk_map_variant";
-import { s_blf_chunk_saved_film_header } from "./s_blf_chunk_saved_film_header";
+import { c_game_engine_slayer_variant } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/game_engine_slayer.js";
+import { s_blf_chunk_map_variant } from "./s_blf_chunk_map_variant.js";
+import { s_blf_chunk_saved_film_header } from "./s_blf_chunk_saved_film_header.js";
 
 describe("s_blf_chunk_saved_film_header", () => {
   it("matches blf_lib sizes", () => {

@@ -2,7 +2,7 @@ import type {
   BitfieldOf,
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
+} from "../../../../../bitstream/index.js";
 /** Matches `e_numeric_comparison` in blf_lib `megalogamengine_conditions.rs`. */
 export enum e_numeric_comparison {
   less_than = 0,
@@ -98,8 +98,8 @@ import {
   c_object_type_reference,
   c_player_reference,
   c_team_reference,
-} from "./megalogamengine_references";
-import { s_variant_variable } from "./megalogamengine_variant_variable";
+} from "./megalogamengine_references.js";
+import { s_variant_variable } from "./megalogamengine_variant_variable.js";
 
 export class s_condition_if_parameters {
   m_left = new s_variant_variable();

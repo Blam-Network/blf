@@ -1,7 +1,7 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
+} from "../../../../bitstream/index.js";
 import {
   angle_to_axes_internal,
   assert_valid_real_normal3d,
@@ -11,11 +11,11 @@ import {
   k_real_epsilon,
   type real_vector3d,
   real_vector3d_default,
-} from "../../../../bitstream/math";
+} from "../../../../bitstream/math.js";
 import {
   dequantize_unit_vector3d,
   quantize_unit_vector3d_fast,
-} from "../math/real_math";
+} from "../math/real_math.js";
 
 export function read_axes(
   bitstream: c_bitstream_reader,

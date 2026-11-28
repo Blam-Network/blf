@@ -4,15 +4,15 @@ import {
   find_file_chunk,
   read_odst_blind_screenshot as read_blind_screenshot,
   read_halo3_blind_screenshot,
-} from "../../../../tests/lib/blf_files";
-import { s_content_item_metadata } from "../../../blam/halo3odst/v13895_09_04_27_2201_atlas_release/saved_games/saved_game_files";
-import { write_blffile } from "../../../blffile";
-import { s_blf_chunk_content_header as halo3_s_blf_chunk_content_header } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_content_header";
-import { s_blf_chunk_end_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_end_of_file";
-import { s_blf_chunk_screenshot_camera } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_screenshot_camera";
-import { s_blf_chunk_screenshot_data } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_screenshot_data";
-import { s_blf_chunk_start_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_start_of_file";
-import { s_blf_chunk_content_header } from "./s_blf_chunk_content_header";
+} from "../../../../tests/lib/blf_files.js";
+import { s_content_item_metadata } from "../../../blam/halo3odst/v13895_09_04_27_2201_atlas_release/saved_games/saved_game_files.js";
+import { write_blffile } from "../../../blffile.js";
+import { s_blf_chunk_content_header as halo3_s_blf_chunk_content_header } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_content_header.js";
+import { s_blf_chunk_end_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_end_of_file.js";
+import { s_blf_chunk_screenshot_camera } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_screenshot_camera.js";
+import { s_blf_chunk_screenshot_data } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_screenshot_data.js";
+import { s_blf_chunk_start_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_start_of_file.js";
+import { s_blf_chunk_content_header } from "./s_blf_chunk_content_header.js";
 
 const read_content_header = (buffer: Uint8Array) =>
   find_file_chunk(buffer, new s_blf_chunk_content_header());

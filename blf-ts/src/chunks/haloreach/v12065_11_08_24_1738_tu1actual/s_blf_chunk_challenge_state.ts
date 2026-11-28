@@ -1,5 +1,5 @@
 import { c } from "@craftycodie/cstruct";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 /** Challenge category in `dcha` / `s_challenge_state`. */
 export enum e_challenge_category {

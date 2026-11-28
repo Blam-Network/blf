@@ -2,8 +2,7 @@
   "extends": "../tsconfig.json",
   "compilerOptions": {
     "strictPropertyInitialization": false,
-    "plugins": [],
-    "baseUrl": ".."
+    "plugins": []
   },
   "include": ["./**/*.ts"],
   "exclude": ["**/*.test.ts"]

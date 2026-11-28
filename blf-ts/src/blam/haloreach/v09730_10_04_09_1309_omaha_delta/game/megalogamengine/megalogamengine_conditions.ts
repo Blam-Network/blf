@@ -1,7 +1,7 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
+} from "../../../../../bitstream/index.js";
 import {
   e_condition_type,
   e_disposition,
@@ -22,8 +22,8 @@ import {
   s_condition_team_disposition_parameters,
   s_condition_team_is_active_parameters,
   s_condition_timer_expired_parameters,
-} from "../../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_conditions";
-import { s_variant_variable } from "./megalogamengine_variant_variable";
+} from "../../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_conditions.js";
+import { s_variant_variable } from "./megalogamengine_variant_variable.js";
 
 export {
   e_condition_type,

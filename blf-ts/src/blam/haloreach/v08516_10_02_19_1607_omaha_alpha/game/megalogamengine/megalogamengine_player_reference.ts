@@ -1,13 +1,13 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
-import { BlfError } from "../../../../../error";
+} from "../../../../../bitstream/index.js";
+import { BlfError } from "../../../../../error.js";
 import {
   c_explicit_object,
   c_explicit_player,
   c_explicit_team,
-} from "../../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_references";
+} from "../../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_references.js";
 
 /** Matches `e_player_reference_type` in blf_lib omaha_alpha `megalogamengine_player_reference.rs`. */
 export enum e_player_reference_type {

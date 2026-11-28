@@ -1,5 +1,5 @@
 import { c } from "@craftycodie/cstruct";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 /** Omaha Delta rewards persistence (`rpdl` 1.1) — still emitted for TU1 clients. */
 @blf.chunk("rpdl", 1.1)

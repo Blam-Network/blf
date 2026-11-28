@@ -1,3 +1,3 @@
-export * from "../../common";
-export * from "./game";
-export * from "./saved_games";
+export * from "../../common/index.js";
+export * from "./game/index.js";
+export * from "./saved_games/index.js";

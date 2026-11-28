@@ -1,6 +1,10 @@
-import type { BLFChunk, BLFChunkConstructor, s_blf_header } from "./blf_chunk";
-import { BlfError } from "./error";
-import { parse_blf_chunk_version } from "./s_blf_header";
+import type {
+  BLFChunk,
+  BLFChunkConstructor,
+  s_blf_header,
+} from "./blf_chunk.js";
+import { BlfError } from "./error.js";
+import { parse_blf_chunk_version } from "./s_blf_header.js";
 
 type StringLength<
   S extends string,

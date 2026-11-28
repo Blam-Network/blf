@@ -2,7 +2,7 @@ import { c } from "@craftycodie/cstruct";
 import {
   int16_point2d,
   int16_rectangle2d,
-} from "../../../blam/common/math/integer_math";
+} from "../../../blam/common/math/integer_math.js";
 import {
   real_matrix4x3,
   real_plane3d,
@@ -11,8 +11,8 @@ import {
   real_rectangle2d,
   real_vector2d,
   real_vector3d,
-} from "../../../blam/common/math/real_math";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+} from "../../../blam/common/math/real_math.js";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 /** 0x88 bytes. */
 export const render_camera = c.struct({

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { e_bitstream_byte_order } from "./enums";
-import { BitstreamError } from "./errors";
-import { c_bitstream_reader } from "./reader";
+import { e_bitstream_byte_order } from "./enums.js";
+import { BitstreamError } from "./errors.js";
+import { c_bitstream_reader } from "./reader.js";
 
 enum e_sample {
   a = 1,

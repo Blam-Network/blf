@@ -1,5 +1,5 @@
 import { c } from "@craftycodie/cstruct";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 /** Halo 3 local display info (`clif` 1.1, 12 bytes). */
 @blf.chunk("clif", 1.1)

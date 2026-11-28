@@ -1,5 +1,5 @@
 import { c } from "@craftycodie/cstruct";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 /** Reach `ssig` 1.1 (name is a guess, as in blf_lib). */
 @blf.chunk("ssig", 1.1)

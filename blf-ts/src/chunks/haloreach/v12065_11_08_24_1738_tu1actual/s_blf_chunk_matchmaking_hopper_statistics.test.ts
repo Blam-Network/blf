@@ -1,12 +1,12 @@
 import { c } from "@craftycodie/cstruct";
 import { describe, expect, it } from "vitest";
-import { search_for_chunk } from "../../../blf_chunk";
+import { search_for_chunk } from "../../../blf_chunk.js";
 
 import {
   build_hopper_statistics_file,
   s_blf_chunk_matchmaking_hopper_statistics,
   s_online_population_statistic,
-} from "./s_blf_chunk_matchmaking_hopper_statistics";
+} from "./s_blf_chunk_matchmaking_hopper_statistics.js";
 
 function make_hopper(
   hopper_identifier: number,

@@ -2,9 +2,12 @@ import { c } from "@craftycodie/cstruct";
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
+} from "../../../../bitstream/index.js";
 
-import { type StaticArray, staticArray } from "../../../../types/static_array";
+import {
+  type StaticArray,
+  staticArray,
+} from "../../../../types/static_array.js";
 import {
   content_item_metadata_decode,
   content_item_metadata_encode,
@@ -13,12 +16,12 @@ import {
   s_content_item_general_metadata,
   s_content_item_history,
   s_content_item_metadata,
-} from "../saved_games/saved_game_files";
+} from "../saved_games/saved_game_files.js";
 import {
   c_player_traits,
   e_grenade_count_setting,
-} from "./game_engine_player_traits";
-import { c_string_table, string_table_field } from "./string_table";
+} from "./game_engine_player_traits.js";
+import { c_string_table, string_table_field } from "./string_table.js";
 
 export enum e_team_changing_type {
   disabled = 0,

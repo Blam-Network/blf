@@ -1,7 +1,7 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
+} from "../../../../../bitstream/index.js";
 export class s_game_engine_player_rating_parameters {
   m_rating_scale = 0;
   m_kill_weight = 0;

@@ -1,12 +1,12 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { reach_spartan_render_auiu_cmp_fixture } from "../../../../tests/fixtures/paths";
-import { find_chunk, getBlfChunkMeta } from "../../../blf_chunk";
-import { s_blf_chunk_compressed_data } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_compressed_data";
+import { reach_spartan_render_auiu_cmp_fixture } from "../../../../tests/fixtures/paths.js";
+import { find_chunk, getBlfChunkMeta } from "../../../blf_chunk.js";
+import { s_blf_chunk_compressed_data } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_compressed_data.js";
 import {
   AUIU_HEADER_SIZE,
   s_blf_chunk_auth_upload_image,
-} from "./s_blf_chunk_auth_upload_image";
+} from "./s_blf_chunk_auth_upload_image.js";
 
 describe("s_blf_chunk_auth_upload_image", () => {
   it("is auiu 1.2", () => {

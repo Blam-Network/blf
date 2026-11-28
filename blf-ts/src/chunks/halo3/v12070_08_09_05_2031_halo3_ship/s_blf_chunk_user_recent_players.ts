@@ -1,10 +1,10 @@
 import { c } from "@craftycodie/cstruct";
-import { BLFChunkBase, blf } from "../../../blf_chunk";
-import { write_blffile } from "../../../blffile";
-import { BlfError } from "../../../error";
-import { s_blf_chunk_author } from "./s_blf_chunk_author";
-import { s_blf_chunk_end_of_file } from "./s_blf_chunk_end_of_file";
-import { s_blf_chunk_start_of_file } from "./s_blf_chunk_start_of_file";
+import { BLFChunkBase, blf } from "../../../blf_chunk.js";
+import { write_blffile } from "../../../blffile.js";
+import { BlfError } from "../../../error.js";
+import { s_blf_chunk_author } from "./s_blf_chunk_author.js";
+import { s_blf_chunk_end_of_file } from "./s_blf_chunk_end_of_file.js";
+import { s_blf_chunk_start_of_file } from "./s_blf_chunk_start_of_file.js";
 
 /** One recent player (10 bytes, unaligned: the xuid follows the u16 directly). */
 export const s_files_user_recent_players_entry = c.struct({

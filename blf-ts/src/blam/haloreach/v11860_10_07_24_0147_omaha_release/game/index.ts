@@ -1,1 +1,1 @@
-export * from "./game_variant";
+export * from "./game_variant.js";

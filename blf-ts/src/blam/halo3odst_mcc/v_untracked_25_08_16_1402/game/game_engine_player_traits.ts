@@ -1,7 +1,7 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
+} from "../../../../bitstream/index.js";
 
 export class c_player_trait_weapons {
   m_initial_grenade_count_setting = 0;

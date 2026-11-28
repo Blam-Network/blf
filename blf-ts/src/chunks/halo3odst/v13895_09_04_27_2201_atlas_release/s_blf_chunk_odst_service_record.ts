@@ -1,5 +1,5 @@
 import { c } from "@craftycodie/cstruct";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 import {
   Color,
   EliteArmour,
@@ -9,7 +9,7 @@ import {
   SpartanBody,
   SpartanHelmet,
   SpartanShoulder,
-} from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_service_record";
+} from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_service_record.js";
 
 /**
  * Halo 3: ODST service record (`osri` 2.0, 0x60 bytes).

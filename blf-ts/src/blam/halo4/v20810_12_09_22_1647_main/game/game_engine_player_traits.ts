@@ -1,7 +1,7 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
+} from "../../../../bitstream/index.js";
 
 /** Quantized trait floats: bool presence + 16-bit real in [-200, 200], exact mid/endpoints. */
 const k_trait_float_bits = 16;

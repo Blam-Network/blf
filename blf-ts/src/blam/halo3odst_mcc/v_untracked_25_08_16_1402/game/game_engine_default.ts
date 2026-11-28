@@ -1,13 +1,13 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
-import { s_content_item_metadata } from "../saved_games/saved_game_files";
-import { c_player_traits } from "./game_engine_player_traits";
+} from "../../../../bitstream/index.js";
+import { s_content_item_metadata } from "../saved_games/saved_game_files.js";
+import { c_player_traits } from "./game_engine_player_traits.js";
 import {
   c_game_engine_miscellaneous_options,
   c_game_engine_respawn_options,
-} from "./game_engine_traits";
+} from "./game_engine_traits.js";
 
 function testBit(flags: number, bit: number): boolean {
   return (flags & (1 << bit)) !== 0;

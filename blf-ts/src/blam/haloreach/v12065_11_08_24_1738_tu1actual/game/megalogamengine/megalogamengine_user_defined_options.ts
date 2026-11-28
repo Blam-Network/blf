@@ -2,7 +2,7 @@ import { CFieldType, type c } from "@craftycodie/cstruct";
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
+} from "../../../../../bitstream/index.js";
 export class s_user_defined_option_value {
   m_value = 0;
   m_name_string_index?: number;

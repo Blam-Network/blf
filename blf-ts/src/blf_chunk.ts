@@ -1,8 +1,8 @@
 import { c } from "@craftycodie/cstruct";
-import type { ChunkMetadata } from "./decorators";
-import { chunkMatches, getBlfChunkMeta } from "./decorators";
-import { BlfError } from "./error";
-import { create_blf_header, s_blf_header } from "./s_blf_header";
+import type { ChunkMetadata } from "./decorators.js";
+import { chunkMatches, getBlfChunkMeta } from "./decorators.js";
+import { BlfError } from "./error.js";
+import { create_blf_header, s_blf_header } from "./s_blf_header.js";
 
 export {
   BLF_CHUNK_META,
@@ -15,13 +15,13 @@ export {
   chunk,
   createBlfChunk,
   getBlfChunkMeta,
-} from "./decorators";
+} from "./decorators.js";
 export {
   blf_header_from_version_float,
   create_blf_header,
   parse_blf_chunk_version,
   s_blf_header,
-} from "./s_blf_header";
+} from "./s_blf_header.js";
 
 /** BLF chunk headers are always big-endian. */
 const BLF_HEADER_ENDIAN = "big" as const;

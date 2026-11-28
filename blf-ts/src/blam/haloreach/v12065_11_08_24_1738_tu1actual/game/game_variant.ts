@@ -3,7 +3,7 @@ import type {
   BitfieldOf,
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
+} from "../../../../bitstream/index.js";
 import {
   bigBitfieldFromWords,
   bigBitfieldToWords,
@@ -14,36 +14,36 @@ import {
   decodeBigBitfield,
   defaultBigBitfield,
   encodeBigBitfield,
-} from "../../../../bitstream";
-import { BlfError } from "../../../../error";
-import { counted_array } from "../memory/counted_array";
-import type { s_content_item_metadata } from "../saved_games/saved_game_files";
-import { c_game_engine_base_variant } from "./game_engine_default";
+} from "../../../../bitstream/index.js";
+import { BlfError } from "../../../../error.js";
+import { counted_array } from "../memory/counted_array.js";
+import type { s_content_item_metadata } from "../saved_games/saved_game_files.js";
+import { c_game_engine_base_variant } from "./game_engine_default.js";
 import {
   e_sandbox_edit_mode_settings,
   e_sandbox_variant_flags,
-} from "./game_engine_enums";
-import { c_player_traits } from "./game_engine_player_traits";
-import { c_game_engine_survival_variant } from "./game_engine_survival";
-import { s_player_trait_option } from "./game_engine_traits";
-import { s_game_engine_player_rating_parameters } from "./megalogamengine/game_engine_player_rating_parameters";
+} from "./game_engine_enums.js";
+import { c_player_traits } from "./game_engine_player_traits.js";
+import { c_game_engine_survival_variant } from "./game_engine_survival.js";
+import { s_player_trait_option } from "./game_engine_traits.js";
+import { s_game_engine_player_rating_parameters } from "./megalogamengine/game_engine_player_rating_parameters.js";
 import {
   action_field,
   c_action,
-} from "./megalogamengine/megalogamengine_actions";
+} from "./megalogamengine/megalogamengine_actions.js";
 import {
   c_condition,
   condition_field,
-} from "./megalogamengine/megalogamengine_conditions";
-import { e_megalo_widget_position } from "./megalogamengine/megalogamengine_hud_widgets";
-import { c_object_filter } from "./megalogamengine/megalogamengine_map_objects";
-import { c_megalogamengine_map_permissions } from "./megalogamengine/megalogamengine_map_permissions";
-import { c_megalo_game_statistic } from "./megalogamengine/megalogamengine_statistics";
-import { c_trigger } from "./megalogamengine/megalogamengine_trigger";
+} from "./megalogamengine/megalogamengine_conditions.js";
+import { e_megalo_widget_position } from "./megalogamengine/megalogamengine_hud_widgets.js";
+import { c_object_filter } from "./megalogamengine/megalogamengine_map_objects.js";
+import { c_megalogamengine_map_permissions } from "./megalogamengine/megalogamengine_map_permissions.js";
+import { c_megalo_game_statistic } from "./megalogamengine/megalogamengine_statistics.js";
+import { c_trigger } from "./megalogamengine/megalogamengine_trigger.js";
 import {
   s_user_defined_option,
   user_defined_options_field,
-} from "./megalogamengine/megalogamengine_user_defined_options";
+} from "./megalogamengine/megalogamengine_user_defined_options.js";
 import {
   s_variable_metadata_global,
   s_variable_metadata_object,
@@ -53,8 +53,8 @@ import {
   variable_metadata_object_field,
   variable_metadata_player_field,
   variable_metadata_team_field,
-} from "./megalogamengine/megalogamengine_variable_metadata";
-import { c_string_table, string_table_field } from "./string_table";
+} from "./megalogamengine/megalogamengine_variable_metadata.js";
+import { c_string_table, string_table_field } from "./string_table.js";
 
 @c.class()
 export class s_custom_game_engine_definition {

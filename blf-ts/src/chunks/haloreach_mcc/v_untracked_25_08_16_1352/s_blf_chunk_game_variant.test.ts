@@ -1,13 +1,13 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { reach_12065_oddball_fixture } from "../../../../tests/fixtures/paths";
-import { security_calculate_hash } from "../../../blam/common/cache/security_functions";
-import { e_game_engine_type } from "../../../blam/haloreach_mcc/v_untracked_25_08_16_1352/game/game_variant";
-import { search_for_chunk } from "../../../blf_chunk";
+import { reach_12065_oddball_fixture } from "../../../../tests/fixtures/paths.js";
+import { security_calculate_hash } from "../../../blam/common/cache/security_functions.js";
+import { e_game_engine_type } from "../../../blam/haloreach_mcc/v_untracked_25_08_16_1352/game/game_variant.js";
+import { search_for_chunk } from "../../../blf_chunk.js";
 import {
   MPVR_PAYLOAD_SIZE,
   s_blf_chunk_game_variant,
-} from "./s_blf_chunk_game_variant";
+} from "./s_blf_chunk_game_variant.js";
 
 describe("s_blf_chunk_game_variant", () => {
   it("decodes mpvr header fields and game-engine enum", () => {

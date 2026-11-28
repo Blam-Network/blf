@@ -1,5 +1,5 @@
 import { c } from "@craftycodie/cstruct";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 /**
  * Reach alpha player data (`fupd` 6.0). Same fields as TU1 `fupd` 7.0, but

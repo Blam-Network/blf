@@ -2,8 +2,8 @@ import { c } from "@craftycodie/cstruct";
 import {
   e_purchase_state_flags,
   s_persistent_per_commendation_state,
-} from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/game/player_rewards";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+} from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/game/player_rewards.js";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 /** Reach TU1 rewards persistence download (`rpdl` 2.1, 0x21B-byte body). */
 @blf.chunk("rpdl", 2.1)

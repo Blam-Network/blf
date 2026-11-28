@@ -1,6 +1,6 @@
 import { c } from "@craftycodie/cstruct";
-import { BLFChunkBase, blf } from "../../../blf_chunk";
-import { BlfError } from "../../../error";
+import { BLFChunkBase, blf } from "../../../blf_chunk.js";
+import { BlfError } from "../../../error.js";
 
 const k_max_transfers = 8;
 

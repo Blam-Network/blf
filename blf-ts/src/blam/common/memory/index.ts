@@ -1,1 +1,1 @@
-export * from "./data_compress";
+export * from "./data_compress.js";

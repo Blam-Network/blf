@@ -1,8 +1,8 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
-import { c_player_traits } from "./game_engine_player_traits";
+} from "../../../../bitstream/index.js";
+import { c_player_traits } from "./game_engine_player_traits.js";
 
 /** `TraitSetTypes::Value` (0..1), 1 bit. */
 export enum e_trait_set_type {

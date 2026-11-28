@@ -3,11 +3,11 @@ import {
   c_bitstream_reader,
   c_bitstream_writer,
   e_bitstream_byte_order,
-} from "../../../bitstream";
-import { security_calculate_hash } from "../../../blam/common/cache/security_functions";
-import { c_map_variant } from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/saved_games/scenario_map_variant";
-import { BLFChunkBase, blf } from "../../../blf_chunk";
-import { BlfError } from "../../../error";
+} from "../../../bitstream/index.js";
+import { security_calculate_hash } from "../../../blam/common/cache/security_functions.js";
+import { c_map_variant } from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/saved_games/scenario_map_variant.js";
+import { BLFChunkBase, blf } from "../../../blf_chunk.js";
+import { BlfError } from "../../../error.js";
 
 /** Reach map variant chunk packed bitstream storage (bytes). */
 export const map_variant_storage_capacity = 0x7000;

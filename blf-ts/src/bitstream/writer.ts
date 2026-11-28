@@ -1,17 +1,17 @@
-import { bigFlagsToWords } from "./big_bitfield";
+import { bigFlagsToWords } from "./big_bitfield.js";
 import {
   type BitfieldFields,
   type BitfieldOf,
   bitfieldToRaw,
-} from "./bitfield";
-import { enumWireIndexFromMember, type NumericEnum } from "./enum";
+} from "./bitfield.js";
+import { enumWireIndexFromMember, type NumericEnum } from "./enum.js";
 import {
   e_bitstream_byte_fill_direction,
   e_bitstream_byte_order,
   e_bitstream_state,
-} from "./enums";
-import { assert_ok, BitstreamError } from "./errors";
-import { quantize_real } from "./math";
+} from "./enums.js";
+import { assert_ok, BitstreamError } from "./errors.js";
+import { quantize_real } from "./math.js";
 
 const {
   _bitstream_byte_fill_direction_msb_to_lsb,

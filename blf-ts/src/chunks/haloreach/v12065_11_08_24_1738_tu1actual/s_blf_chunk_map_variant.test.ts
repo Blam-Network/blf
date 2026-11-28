@@ -3,20 +3,20 @@ import {
   c_bitstream_reader,
   c_bitstream_writer,
   e_bitstream_byte_order,
-} from "../../../bitstream";
-import { global_up3d } from "../../../bitstream/math";
-import { security_calculate_hash } from "../../../blam/common/cache/security_functions";
-import { get_unit_vector_encoding_constants } from "../../../blam/common/math/unit_vector_quantization";
-import { e_file_type } from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/saved_games/saved_game_files";
+} from "../../../bitstream/index.js";
+import { global_up3d } from "../../../bitstream/math.js";
+import { security_calculate_hash } from "../../../blam/common/cache/security_functions.js";
+import { get_unit_vector_encoding_constants } from "../../../blam/common/math/unit_vector_quantization.js";
+import { e_file_type } from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/saved_games/saved_game_files.js";
 import {
   c_map_variant,
   s_variant_object_datum,
-} from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/saved_games/scenario_map_variant";
-import { search_for_chunk } from "../../../blf_chunk";
+} from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/saved_games/scenario_map_variant.js";
+import { search_for_chunk } from "../../../blf_chunk.js";
 import {
   map_variant_storage_capacity,
   s_blf_chunk_map_variant,
-} from "./s_blf_chunk_map_variant";
+} from "./s_blf_chunk_map_variant.js";
 
 function create_minimal_map_variant(): c_map_variant {
   const map_variant = new c_map_variant();

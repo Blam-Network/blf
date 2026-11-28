@@ -1,6 +1,6 @@
 import type { c } from "@craftycodie/cstruct";
-import { BLFChunkBase, blf } from "../../../blf_chunk";
-import { BlfError } from "../../../error";
+import { BLFChunkBase, blf } from "../../../blf_chunk.js";
+import { BlfError } from "../../../error.js";
 
 /** Fixed big-endian header before RGBA pixels in `auiu` 1.2. */
 export const AUIU_HEADER_SIZE = 12;

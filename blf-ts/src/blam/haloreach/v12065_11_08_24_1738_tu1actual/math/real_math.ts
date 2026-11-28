@@ -4,12 +4,12 @@ import {
   normalize3d,
   quantize_real,
   type real_vector3d,
-} from "../../../../bitstream/math";
+} from "../../../../bitstream/math.js";
 import type {
   real_point3d,
   real_rectangle3d,
-} from "../../../common/math/real_types";
-import { get_unit_vector_encoding_constants } from "../../../common/math/unit_vector_quantization";
+} from "../../../common/math/real_types.js";
+import { get_unit_vector_encoding_constants } from "../../../common/math/unit_vector_quantization.js";
 
 export function quantize_real_point3d_per_axis(
   position: real_point3d,

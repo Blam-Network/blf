@@ -2,9 +2,9 @@ import { c } from "@craftycodie/cstruct";
 import {
   s_online_file_metadata,
   s_online_file_tag,
-} from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/networking/online/files/online_file_metadata";
-import { BLFChunkBase, blf } from "../../../blf_chunk";
-import { BlfError } from "../../../error";
+} from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/networking/online/files/online_file_metadata.js";
+import { BLFChunkBase, blf } from "../../../blf_chunk.js";
+import { BlfError } from "../../../error.js";
 
 /** The fixed part of `fitm`, before the entries. */
 const s_online_file_listing_header = c.struct({

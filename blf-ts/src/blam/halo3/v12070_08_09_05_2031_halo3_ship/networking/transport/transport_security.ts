@@ -1,5 +1,5 @@
 import { c } from "@craftycodie/cstruct";
-import { ipv4_address } from "../../cseries/cseries_types";
+import { ipv4_address } from "../../cseries/cseries_types.js";
 
 /** Halo 3 `s_transport_secure_address` (0x24 bytes). */
 export const s_transport_secure_address = c.struct({

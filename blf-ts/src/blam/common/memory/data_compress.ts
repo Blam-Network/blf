@@ -1,5 +1,5 @@
 import { deflate, inflate } from "pako";
-import { BlfError } from "../../../error";
+import { BlfError } from "../../../error.js";
 
 /**
  * Zlib (RFC 1950) compression matching blf_lib `runtime_data_compress`:

@@ -5,20 +5,20 @@ import {
   read_halo3_11637_blind_screenshot as read_11637_blind_screenshot,
   read_halo3_blind_screenshot as read_blind_screenshot,
   read_halo3_fileshare_screenshot as read_fileshare_screenshot,
-} from "../../../../tests/lib/blf_files";
-import { s_content_item_metadata } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/saved_games/saved_game_files";
-import { write_blffile } from "../../../blffile";
-import { s_blf_chunk_compressed_data } from "./s_blf_chunk_compressed_data";
-import { s_blf_chunk_content_header } from "./s_blf_chunk_content_header";
-import { s_blf_chunk_end_of_file } from "./s_blf_chunk_end_of_file";
+} from "../../../../tests/lib/blf_files.js";
+import { s_content_item_metadata } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/saved_games/saved_game_files.js";
+import { write_blffile } from "../../../blffile.js";
+import { s_blf_chunk_compressed_data } from "./s_blf_chunk_compressed_data.js";
+import { s_blf_chunk_content_header } from "./s_blf_chunk_content_header.js";
+import { s_blf_chunk_end_of_file } from "./s_blf_chunk_end_of_file.js";
 import {
   render_camera,
   render_projection,
   s_blf_chunk_screenshot_camera,
   s_saved_camera,
-} from "./s_blf_chunk_screenshot_camera";
-import { s_blf_chunk_screenshot_data } from "./s_blf_chunk_screenshot_data";
-import { s_blf_chunk_start_of_file } from "./s_blf_chunk_start_of_file";
+} from "./s_blf_chunk_screenshot_camera.js";
+import { s_blf_chunk_screenshot_data } from "./s_blf_chunk_screenshot_data.js";
+import { s_blf_chunk_start_of_file } from "./s_blf_chunk_start_of_file.js";
 
 const read_content_header = (buffer: Uint8Array) =>
   find_file_chunk(buffer, new s_blf_chunk_content_header());

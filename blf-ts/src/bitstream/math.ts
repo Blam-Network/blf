@@ -1,4 +1,4 @@
-import { assert_ok } from "./errors";
+import { assert_ok } from "./errors.js";
 
 export type real_vector3d = {
   i: number;

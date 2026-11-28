@@ -3,9 +3,12 @@ import type {
   BitfieldOf,
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
-import { bitfieldFromRaw, bitfieldToRaw } from "../../../../../bitstream";
-import { c_object_type_reference } from "./megalogamengine_references";
+} from "../../../../../bitstream/index.js";
+import {
+  bitfieldFromRaw,
+  bitfieldToRaw,
+} from "../../../../../bitstream/index.js";
+import { c_object_type_reference } from "./megalogamengine_references.js";
 
 const k_object_filter_valid_parameters = [
   "object_type",

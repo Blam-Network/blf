@@ -1,17 +1,17 @@
 import { c } from "@craftycodie/cstruct";
-import { type BLFChunk, blf, CStructBLFChunk } from "../../../blf_chunk";
-import { write_blffile } from "../../../blffile";
-import { s_blf_chunk_odst_service_record } from "../../halo3odst/v13895_09_04_27_2201_atlas_release/s_blf_chunk_odst_service_record";
-import { s_blf_chunk_player_data as s_blf_chunk_player_data_v1 } from "../v08172_07_03_08_2240_delta/s_blf_chunk_player_data";
-import { s_blf_chunk_player_data as s_blf_chunk_player_data_v2 } from "../v10015_07_05_14_2217_delta/s_blf_chunk_player_data";
-import { s_blf_chunk_author } from "./s_blf_chunk_author";
-import { s_blf_chunk_end_of_file } from "./s_blf_chunk_end_of_file";
+import { type BLFChunk, blf, CStructBLFChunk } from "../../../blf_chunk.js";
+import { write_blffile } from "../../../blffile.js";
+import { s_blf_chunk_odst_service_record } from "../../halo3odst/v13895_09_04_27_2201_atlas_release/s_blf_chunk_odst_service_record.js";
+import { s_blf_chunk_player_data as s_blf_chunk_player_data_v1 } from "../v08172_07_03_08_2240_delta/s_blf_chunk_player_data.js";
+import { s_blf_chunk_player_data as s_blf_chunk_player_data_v2 } from "../v10015_07_05_14_2217_delta/s_blf_chunk_player_data.js";
+import { s_blf_chunk_author } from "./s_blf_chunk_author.js";
+import { s_blf_chunk_end_of_file } from "./s_blf_chunk_end_of_file.js";
 import {
   s_blf_chunk_file_transfers,
   type s_files_user_auto_download_queue_item,
-} from "./s_blf_chunk_file_transfers";
-import { s_blf_chunk_service_record } from "./s_blf_chunk_service_record";
-import { s_blf_chunk_start_of_file } from "./s_blf_chunk_start_of_file";
+} from "./s_blf_chunk_file_transfers.js";
+import { s_blf_chunk_service_record } from "./s_blf_chunk_service_record.js";
+import { s_blf_chunk_start_of_file } from "./s_blf_chunk_start_of_file.js";
 
 /** Flags for {@link s_blf_chunk_player_data.bungie_user_role}. */
 export enum e_bungienet_user_flags {

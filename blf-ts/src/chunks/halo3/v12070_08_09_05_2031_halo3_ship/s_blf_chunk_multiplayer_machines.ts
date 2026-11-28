@@ -2,9 +2,9 @@ import { c } from "@craftycodie/cstruct";
 import {
   k_maximum_machines,
   s_machine_identifier,
-} from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/game_options";
-import { s_transport_secure_address } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/networking/transport/transport_security";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+} from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/game_options.js";
+import { s_transport_secure_address } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/networking/transport/transport_security.js";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 export enum e_online_nat_type {
   Unknown = 0,

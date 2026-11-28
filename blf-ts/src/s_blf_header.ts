@@ -1,6 +1,6 @@
 import { c } from "@craftycodie/cstruct";
-import { chunkSignature } from "./chunk_signature";
-import { BlfError } from "./error";
+import { chunkSignature } from "./chunk_signature.js";
+import { BlfError } from "./error.js";
 
 export function parse_blf_chunk_version(version: number | string) {
   if (typeof version === "number") {

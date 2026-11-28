@@ -1,12 +1,12 @@
 import { c } from "@craftycodie/cstruct";
 import { describe, expect, it } from "vitest";
-import { s_online_file_summary_listing_entry } from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/networking/online/files/online_file_summary_listing";
-import { search_for_chunk } from "../../../blf_chunk";
+import { s_online_file_summary_listing_entry } from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/networking/online/files/online_file_summary_listing.js";
+import { search_for_chunk } from "../../../blf_chunk.js";
 
-import { write_blffile } from "../../../index";
-import { s_blf_chunk_end_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_end_of_file";
-import { s_blf_chunk_start_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_start_of_file";
-import { s_blf_chunk_online_file_summary } from "./s_blf_chunk_online_file_summary";
+import { write_blffile } from "../../../index.js";
+import { s_blf_chunk_end_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_end_of_file.js";
+import { s_blf_chunk_start_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_start_of_file.js";
+import { s_blf_chunk_online_file_summary } from "./s_blf_chunk_online_file_summary.js";
 
 function make_entry(
   share_id: bigint,

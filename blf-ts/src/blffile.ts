@@ -1,5 +1,5 @@
 import type { c } from "@craftycodie/cstruct";
-import { type BLFChunk, getBlfChunkMeta } from "./blf_chunk";
+import { type BLFChunk, getBlfChunkMeta } from "./blf_chunk.js";
 
 /** Concatenate chunks (each with a 12-byte BLF header) in order. */
 export function write_blffile(

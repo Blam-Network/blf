@@ -3,10 +3,10 @@ import {
   c_bitstream_reader,
   c_bitstream_writer,
   e_bitstream_byte_order,
-} from "../../../bitstream";
-import { c_game_variant } from "../../../blam/halo4/v20810_12_09_22_1647_main/game/game_variant";
-import { BLFChunkBase, blf } from "../../../blf_chunk";
-import { BlfError } from "../../../error";
+} from "../../../bitstream/index.js";
+import { c_game_variant } from "../../../blam/halo4/v20810_12_09_22_1647_main/game/game_variant.js";
+import { BLFChunkBase, blf } from "../../../blf_chunk.js";
+import { BlfError } from "../../../error.js";
 
 /**
  * Halo 4 matchmaking game variant chunk (`gvar` 54.1).

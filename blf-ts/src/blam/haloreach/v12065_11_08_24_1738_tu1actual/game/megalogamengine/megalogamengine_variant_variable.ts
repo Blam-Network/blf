@@ -1,9 +1,9 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
-import { BlfError } from "../../../../../error";
-import { class_union } from "../../memory/class_union";
+} from "../../../../../bitstream/index.js";
+import { BlfError } from "../../../../../error.js";
+import { class_union } from "../../memory/class_union.js";
 import {
   c_custom_timer_reference,
   c_custom_variable_reference,
@@ -15,7 +15,7 @@ import {
   object_reference_field,
   player_reference_field,
   team_reference_field,
-} from "./megalogamengine_references";
+} from "./megalogamengine_references.js";
 
 function requireField<T>(value: T | undefined, message: string): T {
   if (value === undefined) {

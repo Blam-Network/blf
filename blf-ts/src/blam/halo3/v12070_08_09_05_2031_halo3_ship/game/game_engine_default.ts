@@ -1,10 +1,10 @@
 import { c } from "@craftycodie/cstruct";
-import { s_content_item_metadata } from "../saved_games/saved_game_files";
-import { c_player_traits } from "./game_engine_player_traits";
+import { s_content_item_metadata } from "../saved_games/saved_game_files.js";
+import { c_player_traits } from "./game_engine_player_traits.js";
 import {
   c_game_engine_miscellaneous_options,
   c_game_engine_respawn_options,
-} from "./game_engine_traits";
+} from "./game_engine_traits.js";
 
 export const k_game_engine_type_count = 11;
 

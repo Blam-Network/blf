@@ -1,11 +1,11 @@
 import type { c } from "@craftycodie/cstruct";
-import { BLFChunkBase, blf } from "../../../blf_chunk";
-import { write_blffile } from "../../../blffile";
-import { BlfError } from "../../../error";
-import { read_blffile } from "../../../read_blffile";
-import { s_blf_chunk_multiplayer_player_statistics } from "./s_blf_chunk_multiplayer_player_statistics";
-import { s_blf_chunk_multiplayer_player_vs_player_statistics } from "./s_blf_chunk_multiplayer_player_vs_player_statistics";
-import { s_blf_chunk_multiplayer_team_statistics } from "./s_blf_chunk_multiplayer_team_statistics";
+import { BLFChunkBase, blf } from "../../../blf_chunk.js";
+import { write_blffile } from "../../../blffile.js";
+import { BlfError } from "../../../error.js";
+import { read_blffile } from "../../../read_blffile.js";
+import { s_blf_chunk_multiplayer_player_statistics } from "./s_blf_chunk_multiplayer_player_statistics.js";
+import { s_blf_chunk_multiplayer_player_vs_player_statistics } from "./s_blf_chunk_multiplayer_player_vs_player_statistics.js";
+import { s_blf_chunk_multiplayer_team_statistics } from "./s_blf_chunk_multiplayer_team_statistics.js";
 
 /**
  * Halo 3 game results statistics (`_par` 1.1, 0x4C14 bytes): a chunk count,

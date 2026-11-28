@@ -1,13 +1,13 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
-import { c_object_type_reference } from "../../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_references";
-import { c_custom_timer_reference } from "./megalogamengine_custom_timer_reference";
-import { c_object_reference } from "./megalogamengine_object_reference";
-import { c_player_reference } from "./megalogamengine_player_reference";
-import { c_team_reference } from "./megalogamengine_team_reference";
-import { s_variant_variable } from "./megalogamengine_variant_variable";
+} from "../../../../../bitstream/index.js";
+import { c_object_type_reference } from "../../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_references.js";
+import { c_custom_timer_reference } from "./megalogamengine_custom_timer_reference.js";
+import { c_object_reference } from "./megalogamengine_object_reference.js";
+import { c_player_reference } from "./megalogamengine_player_reference.js";
+import { c_team_reference } from "./megalogamengine_team_reference.js";
+import { s_variant_variable } from "./megalogamengine_variant_variable.js";
 
 /** Matches `e_numeric_comparison` in blf_lib omaha_alpha `megalogamengine_conditions.rs`. */
 export enum e_numeric_comparison {

@@ -1,15 +1,15 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
-import { BlfError } from "../../../../../error";
-import { e_explicit_object_type } from "./megalogamengine_explicit_object";
-import { e_explicit_player_type } from "./megalogamengine_explicit_player";
-import { e_explicit_team_type } from "./megalogamengine_explicit_team";
+} from "../../../../../bitstream/index.js";
+import { BlfError } from "../../../../../error.js";
+import { e_explicit_object_type } from "./megalogamengine_explicit_object.js";
+import { e_explicit_player_type } from "./megalogamengine_explicit_player.js";
+import { e_explicit_team_type } from "./megalogamengine_explicit_team.js";
 
-export { e_explicit_object_type } from "./megalogamengine_explicit_object";
-export { e_explicit_player_type } from "./megalogamengine_explicit_player";
-export { e_explicit_team_type } from "./megalogamengine_explicit_team";
+export { e_explicit_object_type } from "./megalogamengine_explicit_object.js";
+export { e_explicit_player_type } from "./megalogamengine_explicit_player.js";
+export { e_explicit_team_type } from "./megalogamengine_explicit_team.js";
 
 function requireField<T>(value: T | undefined, message: string): T {
   if (value === undefined) {

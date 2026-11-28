@@ -1,10 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { write_blffile } from "./blffile";
-import { s_blf_chunk_end_of_file } from "./chunks/halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_end_of_file";
-import { s_blf_chunk_screenshot_data } from "./chunks/halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_screenshot_data";
-import { s_blf_chunk_start_of_file } from "./chunks/halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_start_of_file";
-import { s_blf_chunk_screenshot_data as reach_s_blf_chunk_screenshot_data } from "./chunks/haloreach/v12065_11_08_24_1738_tu1actual/s_blf_chunk_screenshot_data";
-import { read_blffile } from "./read_blffile";
+import { write_blffile } from "./blffile.js";
+import { s_blf_chunk_end_of_file } from "./chunks/halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_end_of_file.js";
+import { s_blf_chunk_screenshot_data } from "./chunks/halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_screenshot_data.js";
+import { s_blf_chunk_start_of_file } from "./chunks/halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_start_of_file.js";
+import { s_blf_chunk_screenshot_data as reach_s_blf_chunk_screenshot_data } from "./chunks/haloreach/v12065_11_08_24_1738_tu1actual/s_blf_chunk_screenshot_data.js";
+import { read_blffile } from "./read_blffile.js";
 
 const SCND_NOT_FOUND = /scnd Chunk not found/;
 const EOF_NOT_FOUND = /_eof Chunk not found/;

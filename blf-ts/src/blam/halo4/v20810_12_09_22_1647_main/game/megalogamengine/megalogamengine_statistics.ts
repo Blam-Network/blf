@@ -1,7 +1,7 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
+} from "../../../../../bitstream/index.js";
 
 /** Matches `e_megalo_game_statistic_format` in blf_lib `megalogamengine_statistics.rs`. */
 export enum e_megalo_game_statistic_format {

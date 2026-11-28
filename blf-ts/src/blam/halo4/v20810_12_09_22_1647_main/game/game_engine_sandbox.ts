@@ -1,13 +1,13 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
+} from "../../../../bitstream/index.js";
 import {
   e_sandbox_edit_mode_settings,
   e_sandbox_variant_flags,
-} from "./game_engine_enums";
-import { c_player_traits } from "./game_engine_player_traits";
-import { c_game_engine_custom_variant } from "./game_variant";
+} from "./game_engine_enums.js";
+import { c_player_traits } from "./game_engine_player_traits.js";
+import { c_game_engine_custom_variant } from "./game_variant.js";
 
 export class c_game_engine_sandbox_variant {
   m_custom_variant = new c_game_engine_custom_variant();

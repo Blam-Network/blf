@@ -1,7 +1,7 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
+} from "../../../../../bitstream/index.js";
 
 /** Halo 4 `e_trigger_execution_mode` (`c_enum<...,0,7>` → 0..6, 3 bits). */
 export enum e_trigger_execution_mode {

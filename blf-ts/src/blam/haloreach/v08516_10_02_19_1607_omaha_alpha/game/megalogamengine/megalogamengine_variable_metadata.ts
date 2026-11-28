@@ -1,8 +1,8 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
-import { c_custom_variable_reference } from "./megalogamengine_custom_variable_reference";
+} from "../../../../../bitstream/index.js";
+import { c_custom_variable_reference } from "./megalogamengine_custom_variable_reference.js";
 
 export class s_variable_metadata {
   m_numeric_variables: [c_custom_variable_reference, number][] = [];

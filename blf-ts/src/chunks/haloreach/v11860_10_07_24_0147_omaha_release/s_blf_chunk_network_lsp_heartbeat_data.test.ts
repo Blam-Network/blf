@@ -1,17 +1,17 @@
 import { readFileSync } from "node:fs";
 import { c } from "@craftycodie/cstruct";
 import { describe, expect, it } from "vitest";
-import { reach_presence_heartbeat_1780307835656_fixture } from "../../../../tests/fixtures/paths";
-import { s_player_appearance } from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/game/players";
+import { reach_presence_heartbeat_1780307835656_fixture } from "../../../../tests/fixtures/paths.js";
+import { s_player_appearance } from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/game/players.js";
 import {
   s_network_lsp_heartbeat_data,
   s_network_lsp_heartbeat_player_data,
   s_network_lsp_heartbeat_session_data,
   s_network_lsp_heartbeat_session_player_data,
-} from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/networking/logic/network_lsp_presence";
-import { find_chunk, getBlfChunkMeta } from "../../../blf_chunk";
+} from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/networking/logic/network_lsp_presence.js";
+import { find_chunk, getBlfChunkMeta } from "../../../blf_chunk.js";
 
-import { s_blf_chunk_network_lsp_heartbeat_data } from "./s_blf_chunk_network_lsp_heartbeat_data";
+import { s_blf_chunk_network_lsp_heartbeat_data } from "./s_blf_chunk_network_lsp_heartbeat_data.js";
 
 function bytesToHex(values: number[]): string {
   return values.map((b) => b.toString(16).padStart(2, "0")).join("");

@@ -12,6 +12,7 @@ const versionsDir = path.join(root, "src", "versions");
 const docsVersionsDir = path.join(root, "docs", "guide", "versions");
 const outPath = path.join(root, "docs", ".vitepress", "version-exports.json");
 const TS_EXT = /\.ts$/;
+const JS_EXT = /\.js$/;
 const AUTOGEN_MARKER = "<!-- autogen:version-build -->";
 
 /** GitHub blob base for chunk source links in the docs. */
@@ -99,8 +100,10 @@ function parseChunkExports(barrelPath) {
     if (!exportPath.includes("/chunks/")) {
       continue;
     }
-    const name = path.basename(exportPath).replace(TS_EXT, "");
-    let resolved = path.normalize(path.join(barrelDir, exportPath));
+    // Barrels import "./chunk.js"; the source file is "./chunk.ts".
+    const sourcePath = exportPath.replace(JS_EXT, "");
+    const name = path.basename(sourcePath).replace(TS_EXT, "");
+    let resolved = path.normalize(path.join(barrelDir, sourcePath));
     if (!resolved.endsWith(".ts")) {
       resolved += ".ts";
     }

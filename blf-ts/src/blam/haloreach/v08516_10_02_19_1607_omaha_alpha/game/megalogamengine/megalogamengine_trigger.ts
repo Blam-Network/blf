@@ -1,7 +1,7 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
+} from "../../../../../bitstream/index.js";
 
 /**
  * Matches `e_trigger_execution_mode` in blf_lib omaha_alpha `megalogamengine_trigger.rs`.

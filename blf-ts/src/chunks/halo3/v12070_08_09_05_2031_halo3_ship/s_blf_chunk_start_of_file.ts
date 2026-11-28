@@ -1,5 +1,5 @@
 import { c } from "@craftycodie/cstruct";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 /** Wire values for {@link s_blf_chunk_start_of_file.byte_order_mark}. */
 export enum e_byte_order_mark {

@@ -1,7 +1,7 @@
 import { c } from "@craftycodie/cstruct";
-import { real_point3d } from "../../../blam/common/math/real_math";
-import { BLFChunkBase, blf } from "../../../blf_chunk";
-import { BlfError } from "../../../error";
+import { real_point3d } from "../../../blam/common/math/real_math.js";
+import { BLFChunkBase, blf } from "../../../blf_chunk.js";
+import { BlfError } from "../../../error.js";
 
 export const k_game_results_event_count = 1000;
 

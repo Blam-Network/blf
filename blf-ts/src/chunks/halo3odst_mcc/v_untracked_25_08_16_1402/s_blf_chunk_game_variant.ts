@@ -3,13 +3,13 @@ import {
   c_bitstream_reader,
   c_bitstream_writer,
   e_bitstream_byte_order,
-} from "../../../bitstream";
+} from "../../../bitstream/index.js";
 import {
   c_game_variant,
   k_game_variant_size,
-} from "../../../blam/halo3odst_mcc/v_untracked_25_08_16_1402/game/game_engine_variant";
-import { BLFChunkBase, blf } from "../../../blf_chunk";
-import { BlfError } from "../../../error";
+} from "../../../blam/halo3odst_mcc/v_untracked_25_08_16_1402/game/game_engine_variant.js";
+import { BLFChunkBase, blf } from "../../../blf_chunk.js";
+import { BlfError } from "../../../error.js";
 
 @blf.chunk("mpvr", 3.1)
 export class s_blf_chunk_game_variant extends BLFChunkBase {

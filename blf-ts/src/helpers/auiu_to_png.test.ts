@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { auiu_pixels_to_png } from "./auiu_to_png";
+import { auiu_pixels_to_png } from "./auiu_to_png.js";
 
 const PNG_SIGNATURE = new Uint8Array([137, 80, 78, 71, 13, 10, 26, 10]);
 

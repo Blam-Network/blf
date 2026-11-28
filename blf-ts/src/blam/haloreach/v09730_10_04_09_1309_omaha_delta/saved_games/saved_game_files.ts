@@ -1,7 +1,7 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
+} from "../../../../bitstream/index.js";
 
 import {
   e_file_type,
@@ -13,7 +13,7 @@ import {
   s_content_item_matchmaking_metadata,
   type s_content_item_metadata,
   content_item_metadata_set_defaults as tu1_content_item_metadata_set_defaults,
-} from "../../v12065_11_08_24_1738_tu1actual/saved_games/saved_game_files";
+} from "../../v12065_11_08_24_1738_tu1actual/saved_games/saved_game_files.js";
 
 export {
   e_file_type,
@@ -28,7 +28,7 @@ export {
   s_content_item_history,
   s_content_item_matchmaking_metadata,
   s_content_item_metadata,
-} from "../../v12065_11_08_24_1738_tu1actual/saved_games/saved_game_files";
+} from "../../v12065_11_08_24_1738_tu1actual/saved_games/saved_game_files.js";
 
 /**
  * Omaha Delta/Beta content metadata bitstream layout (matches blf_lib delta

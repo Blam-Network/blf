@@ -1,9 +1,9 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { reach_12065_oddball_fixture } from "../../../../tests/fixtures/paths";
-import { search_for_chunk } from "../../../blf_chunk";
-import { s_blf_chunk_game_variant } from "../../haloreach/v12065_11_08_24_1738_tu1actual/s_blf_chunk_game_variant";
-import { s_blf_chunk_compressed_data } from "./s_blf_chunk_compressed_data";
+import { reach_12065_oddball_fixture } from "../../../../tests/fixtures/paths.js";
+import { search_for_chunk } from "../../../blf_chunk.js";
+import { s_blf_chunk_game_variant } from "../../haloreach/v12065_11_08_24_1738_tu1actual/s_blf_chunk_game_variant.js";
+import { s_blf_chunk_compressed_data } from "./s_blf_chunk_compressed_data.js";
 
 describe("s_blf_chunk_compressed_data", () => {
   it("round-trips an inner mpvr chunk", () => {

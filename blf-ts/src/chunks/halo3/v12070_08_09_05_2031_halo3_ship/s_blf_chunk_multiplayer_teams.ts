@@ -1,6 +1,6 @@
 import { c } from "@craftycodie/cstruct";
-import { k_maximum_teams } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/game_options";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { k_maximum_teams } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/game_options.js";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 export const s_blf_chunk_multiplayer_teams_team = c.struct({
   exists: c.bool(),

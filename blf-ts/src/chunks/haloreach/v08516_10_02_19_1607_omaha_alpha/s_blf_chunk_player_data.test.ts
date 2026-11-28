@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { s_blf_chunk_player_data } from "./s_blf_chunk_player_data";
+import { s_blf_chunk_player_data } from "./s_blf_chunk_player_data.js";
 
 describe("s_blf_chunk_player_data (alpha fupd 6.0)", () => {
   it("defaults hopper_directory to default_hoppers", () => {

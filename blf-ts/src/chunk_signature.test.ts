@@ -1,6 +1,6 @@
 import { c } from "@craftycodie/cstruct";
 import { describe, expect, it } from "vitest";
-import { create_blf_header, s_blf_header } from "./s_blf_header";
+import { create_blf_header, s_blf_header } from "./s_blf_header.js";
 
 describe("chunkSignature", () => {
   it("keeps character order on big-endian", () => {

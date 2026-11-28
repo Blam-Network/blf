@@ -3,7 +3,7 @@ import {
   c_bitstream_reader,
   c_bitstream_writer,
   e_bitstream_byte_order,
-} from "../../../../../bitstream";
+} from "../../../../../bitstream/index.js";
 import {
   c_action,
   e_action_type,
@@ -15,7 +15,7 @@ import {
   s_action_set_player_respawn_vehicle_parameters,
   s_action_set_team_respawn_vehicle_parameters,
   s_action_team_set_vehicle_spawning_parameters,
-} from "./megalogamengine_actions";
+} from "./megalogamengine_actions.js";
 import {
   c_custom_variable_reference,
   c_explicit_object,
@@ -24,7 +24,7 @@ import {
   c_object_reference,
   c_player_reference,
   c_team_reference,
-} from "./megalogamengine_references";
+} from "./megalogamengine_references.js";
 
 const BE = e_bitstream_byte_order._bitstream_byte_order_big_endian;
 const k_trailer = 0xa5;

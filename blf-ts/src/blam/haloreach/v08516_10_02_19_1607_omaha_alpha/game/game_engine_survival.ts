@@ -1,10 +1,10 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
-import { c_game_engine_base_variant } from "./game_engine_default";
-import { c_player_traits } from "./game_engine_player_traits";
-import { c_game_engine_respawn_options } from "./game_engine_traits";
+} from "../../../../bitstream/index.js";
+import { c_game_engine_base_variant } from "./game_engine_default.js";
+import { c_player_traits } from "./game_engine_player_traits.js";
+import { c_game_engine_respawn_options } from "./game_engine_traits.js";
 
 /** Matches `c_ai_traits` in blf_lib omaha_alpha `game_engine_survival.rs`. */
 export class c_ai_traits {

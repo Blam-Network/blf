@@ -1,11 +1,11 @@
 import {
   type c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
+} from "../../../../bitstream/index.js";
 import {
   runtime_data_compress,
   runtime_data_decompress,
-} from "../../../common/memory/data_compress";
+} from "../../../common/memory/data_compress.js";
 export const k_language_count = 12;
 /** Null-terminated UTF-8 bytes (matches blf_lib `write_string_utf8` / `String::as_bytes()`). */
 function read_null_terminated_string(data: Uint8Array, offset: number): string {

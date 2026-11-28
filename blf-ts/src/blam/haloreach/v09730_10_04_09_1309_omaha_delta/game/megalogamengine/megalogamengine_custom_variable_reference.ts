@@ -1,12 +1,12 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
+} from "../../../../../bitstream/index.js";
 import {
   c_explicit_object,
   c_explicit_player,
   c_explicit_team,
-} from "../../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_references";
+} from "../../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_references.js";
 
 /** Matches `e_custom_variable_type` in blf_lib omaha_delta `megalogamengine_custom_variable_reference.rs`. */
 export enum e_custom_variable_type {

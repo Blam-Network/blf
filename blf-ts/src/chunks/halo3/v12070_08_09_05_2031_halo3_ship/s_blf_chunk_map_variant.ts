@@ -1,6 +1,6 @@
 import { c } from "@craftycodie/cstruct";
-import { c_map_variant } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/saved_games/scenario_map_variant";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { c_map_variant } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/saved_games/scenario_map_variant.js";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 /** Halo 3 unpacked map variant (`mapv` 12.1, 0xE098 bytes). */
 @blf.chunk("mapv", 12.1)

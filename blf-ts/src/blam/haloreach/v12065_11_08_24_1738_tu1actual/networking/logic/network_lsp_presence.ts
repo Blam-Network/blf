@@ -2,10 +2,10 @@ import { c } from "@craftycodie/cstruct";
 import {
   e_player_configuration_from_client_flags,
   s_player_appearance,
-} from "../../game/players";
-import { s_network_session_privacy_mode } from "../online/online_guide_xenon";
+} from "../../game/players.js";
+import { s_network_session_privacy_mode } from "../online/online_guide_xenon.js";
 
-export { s_network_session_privacy_mode } from "../online/online_guide_xenon";
+export { s_network_session_privacy_mode } from "../online/online_guide_xenon.js";
 
 /** 9 bytes — `s_static_array<...,16>` stride in Reach TU1. */
 export const s_network_lsp_heartbeat_session_player_data = c.struct({

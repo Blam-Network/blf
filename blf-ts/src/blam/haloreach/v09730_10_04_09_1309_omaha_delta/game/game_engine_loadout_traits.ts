@@ -1,8 +1,8 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
-import { c_object_type_reference } from "../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_references";
+} from "../../../../bitstream/index.js";
+import { c_object_type_reference } from "../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_references.js";
 
 export class s_loadout_unknown_struct {
   m_object_types: c_object_type_reference[] = Array.from(

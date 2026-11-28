@@ -1,9 +1,9 @@
 import { c } from "@craftycodie/cstruct";
-import { BLFChunkBase, blf } from "../../../blf_chunk";
-import { write_blffile } from "../../../blffile";
-import { BlfError } from "../../../error";
-import { s_blf_chunk_end_of_file } from "./s_blf_chunk_end_of_file";
-import { s_blf_chunk_start_of_file } from "./s_blf_chunk_start_of_file";
+import { BLFChunkBase, blf } from "../../../blf_chunk.js";
+import { write_blffile } from "../../../blffile.js";
+import { BlfError } from "../../../error.js";
+import { s_blf_chunk_end_of_file } from "./s_blf_chunk_end_of_file.js";
+import { s_blf_chunk_start_of_file } from "./s_blf_chunk_start_of_file.js";
 
 const k_max_hoppers = 32;
 

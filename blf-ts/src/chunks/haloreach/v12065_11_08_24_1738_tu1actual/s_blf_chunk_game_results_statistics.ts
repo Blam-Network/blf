@@ -1,10 +1,10 @@
 import type { c } from "@craftycodie/cstruct";
-import { BLFChunkBase, blf } from "../../../blf_chunk";
-import { BlfError } from "../../../error";
-import { s_blf_chunk_game_results_player_statistics } from "./s_blf_chunk_game_results_player_statistics";
-import { s_blf_chunk_game_results_player_vs_ai_statistics } from "./s_blf_chunk_game_results_player_vs_ai_statistics";
-import { s_blf_chunk_game_results_player_vs_player_statistics } from "./s_blf_chunk_game_results_player_vs_player_statistics";
-import { s_blf_chunk_game_results_team_statistics } from "./s_blf_chunk_game_results_team_statistics";
+import { BLFChunkBase, blf } from "../../../blf_chunk.js";
+import { BlfError } from "../../../error.js";
+import { s_blf_chunk_game_results_player_statistics } from "./s_blf_chunk_game_results_player_statistics.js";
+import { s_blf_chunk_game_results_player_vs_ai_statistics } from "./s_blf_chunk_game_results_player_vs_ai_statistics.js";
+import { s_blf_chunk_game_results_player_vs_player_statistics } from "./s_blf_chunk_game_results_player_vs_player_statistics.js";
+import { s_blf_chunk_game_results_team_statistics } from "./s_blf_chunk_game_results_team_statistics.js";
 
 const BLF_HEADER_SIZE = 12;
 

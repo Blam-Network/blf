@@ -1,6 +1,6 @@
 import { c } from "@craftycodie/cstruct";
-import { BLFChunkBase, blf } from "../../../blf_chunk";
-import { BlfError } from "../../../error";
+import { BLFChunkBase, blf } from "../../../blf_chunk.js";
+import { BlfError } from "../../../error.js";
 
 /** Reach TU1 list of XUIDs (`idls` 1.1), e.g. a user's friends. */
 @blf.chunk("idls", 1.1)

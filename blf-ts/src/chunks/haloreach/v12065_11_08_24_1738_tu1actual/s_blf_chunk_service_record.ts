@@ -1,6 +1,6 @@
 import { c } from "@craftycodie/cstruct";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
-import { write_blffile } from "../../../blffile";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
+import { write_blffile } from "../../../blffile.js";
 
 /** 32-bit unsigned Unix seconds (`time32_t`), exposed as a `Date`. Writes floor to whole seconds. */
 const time32 = () =>

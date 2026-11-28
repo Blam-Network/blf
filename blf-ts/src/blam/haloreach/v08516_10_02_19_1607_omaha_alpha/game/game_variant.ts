@@ -1,30 +1,30 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
-import { BlfError } from "../../../../error";
-import { s_requisition_palette } from "../../v09730_10_04_09_1309_omaha_delta/game/megalogamengine/megalogamengine_requisitions";
-import { c_object_filter } from "../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_map_objects";
-import { c_megalo_game_statistic } from "../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_statistics";
-import { s_user_defined_option } from "../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_user_defined_options";
-import { c_string_table } from "../../v12065_11_08_24_1738_tu1actual/game/string_table";
-import { c_game_engine_base_variant } from "./game_engine_default";
+} from "../../../../bitstream/index.js";
+import { BlfError } from "../../../../error.js";
+import { s_requisition_palette } from "../../v09730_10_04_09_1309_omaha_delta/game/megalogamengine/megalogamengine_requisitions.js";
+import { c_object_filter } from "../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_map_objects.js";
+import { c_megalo_game_statistic } from "../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_statistics.js";
+import { s_user_defined_option } from "../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_user_defined_options.js";
+import { c_string_table } from "../../v12065_11_08_24_1738_tu1actual/game/string_table.js";
+import { c_game_engine_base_variant } from "./game_engine_default.js";
 import {
   s_loadout_palette_unknown_struct,
   s_loadout_unknown_struct,
-} from "./game_engine_loadout_traits";
-import { c_game_engine_sandbox_variant } from "./game_engine_sandbox";
-import { c_game_engine_survival_variant } from "./game_engine_survival";
-import { s_player_trait_option } from "./game_engine_traits";
-import { c_action } from "./megalogamengine/megalogamengine_actions";
-import { c_condition } from "./megalogamengine/megalogamengine_conditions";
-import { c_trigger } from "./megalogamengine/megalogamengine_trigger";
+} from "./game_engine_loadout_traits.js";
+import { c_game_engine_sandbox_variant } from "./game_engine_sandbox.js";
+import { c_game_engine_survival_variant } from "./game_engine_survival.js";
+import { s_player_trait_option } from "./game_engine_traits.js";
+import { c_action } from "./megalogamengine/megalogamengine_actions.js";
+import { c_condition } from "./megalogamengine/megalogamengine_conditions.js";
+import { c_trigger } from "./megalogamengine/megalogamengine_trigger.js";
 import {
   s_variable_metadata_global,
   s_variable_metadata_object,
   s_variable_metadata_player,
   s_variable_metadata_team,
-} from "./megalogamengine/megalogamengine_variable_metadata";
+} from "./megalogamengine/megalogamengine_variable_metadata.js";
 
 /** Matches `e_game_mode` in blf_lib omaha_alpha `game_variant.rs`. */
 export enum e_game_mode {

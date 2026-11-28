@@ -1,8 +1,8 @@
 // fitm/idls against an independent copy of the wire layout web_private shipped with (pack 1, big endian).
 import { c } from "@craftycodie/cstruct";
 import { expect, it } from "vitest";
-import { s_blf_chunk_online_file_listing } from "./s_blf_chunk_online_file_listing";
-import { s_blf_chunk_xuid_list } from "./s_blf_chunk_xuid_list";
+import { s_blf_chunk_online_file_listing } from "./s_blf_chunk_online_file_listing.js";
+import { s_blf_chunk_xuid_list } from "./s_blf_chunk_xuid_list.js";
 
 const be = { pack: 1, endian: "big" } as const;
 const s_content_item_history = c.struct(

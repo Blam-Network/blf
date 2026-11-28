@@ -1,5 +1,5 @@
 import { CFieldType, type c } from "@craftycodie/cstruct";
-import { BlfError } from "./error";
+import { BlfError } from "./error.js";
 
 /** Fixed 4-byte BLF chunk signature; reverses byte order on little-endian. */
 export class ChunkSignature extends CFieldType<string> {

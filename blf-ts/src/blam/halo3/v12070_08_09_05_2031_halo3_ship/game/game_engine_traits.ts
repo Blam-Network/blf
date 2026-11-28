@@ -1,5 +1,5 @@
 import { c } from "@craftycodie/cstruct";
-import { c_player_traits } from "./game_engine_player_traits";
+import { c_player_traits } from "./game_engine_player_traits.js";
 
 export const c_game_engine_miscellaneous_options = c.struct({
   m_flags: c.u8(),

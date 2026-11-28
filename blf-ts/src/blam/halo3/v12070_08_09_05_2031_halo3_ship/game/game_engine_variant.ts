@@ -1,15 +1,15 @@
 import { CFieldType, c } from "@craftycodie/cstruct";
-import { c_game_engine_assault_variant } from "./game_engine_assault";
-import { c_game_engine_ctf_variant } from "./game_engine_ctf";
-import { c_game_engine_base_variant } from "./game_engine_default";
-import { c_game_engine_infection_variant } from "./game_engine_infection";
-import { c_game_engine_juggernaut_variant } from "./game_engine_juggernaut";
-import { c_game_engine_king_variant } from "./game_engine_king";
-import { c_game_engine_oddball_variant } from "./game_engine_oddball";
-import { c_game_engine_sandbox_variant } from "./game_engine_sandbox";
-import { c_game_engine_slayer_variant } from "./game_engine_slayer";
-import { c_game_engine_territories_variant } from "./game_engine_territories";
-import { c_game_engine_vip_variant } from "./game_engine_vip";
+import { c_game_engine_assault_variant } from "./game_engine_assault.js";
+import { c_game_engine_ctf_variant } from "./game_engine_ctf.js";
+import { c_game_engine_base_variant } from "./game_engine_default.js";
+import { c_game_engine_infection_variant } from "./game_engine_infection.js";
+import { c_game_engine_juggernaut_variant } from "./game_engine_juggernaut.js";
+import { c_game_engine_king_variant } from "./game_engine_king.js";
+import { c_game_engine_oddball_variant } from "./game_engine_oddball.js";
+import { c_game_engine_sandbox_variant } from "./game_engine_sandbox.js";
+import { c_game_engine_slayer_variant } from "./game_engine_slayer.js";
+import { c_game_engine_territories_variant } from "./game_engine_territories.js";
+import { c_game_engine_vip_variant } from "./game_engine_vip.js";
 
 export enum e_game_engine {
   none = 0,

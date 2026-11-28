@@ -1,6 +1,6 @@
 import { c } from "@craftycodie/cstruct";
-import { k_maximum_campaign_players } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/game_options";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { k_maximum_campaign_players } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/game_options.js";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 export const k_campaign_metagame_damage_stack_count = 256;
 

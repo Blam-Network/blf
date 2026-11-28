@@ -1,18 +1,18 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
-import { BlfError } from "../../../../error";
+} from "../../../../bitstream/index.js";
+import { BlfError } from "../../../../error.js";
 import type {
   real_point3d,
   real_rectangle3d,
-} from "../../../common/math/real_types";
-import { point_in_rectangle3d } from "../../../common/math/real_types";
-import { adjust_axis_encoding_bit_count_to_match_error_goals } from "../../../common/simulation/simulation_encoding";
+} from "../../../common/math/real_types.js";
+import { point_in_rectangle3d } from "../../../common/math/real_types.js";
+import { adjust_axis_encoding_bit_count_to_match_error_goals } from "../../../common/simulation/simulation_encoding.js";
 import {
   dequantize_real_point3d_per_axis,
   quantize_real_point3d_per_axis,
-} from "../math/real_math";
+} from "../math/real_math.js";
 
 export function simulation_read_position(
   bitstream: c_bitstream_reader,

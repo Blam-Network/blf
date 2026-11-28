@@ -3,9 +3,12 @@ import type {
   BitfieldOf,
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
-import { bitfieldFromRaw, bitfieldToRaw } from "../../../../../bitstream";
-import { class_union } from "../../memory/class_union";
+} from "../../../../../bitstream/index.js";
+import {
+  bitfieldFromRaw,
+  bitfieldToRaw,
+} from "../../../../../bitstream/index.js";
+import { class_union } from "../../memory/class_union.js";
 /** Matches `e_numeric_comparison` in blf_lib `megalogamengine_conditions.rs`. */
 export enum e_numeric_comparison {
   less_than = 0,
@@ -97,11 +100,11 @@ import {
   object_reference_field,
   player_reference_field,
   team_reference_field,
-} from "./megalogamengine_references";
+} from "./megalogamengine_references.js";
 import {
   s_variant_variable,
   variant_variable_field,
-} from "./megalogamengine_variant_variable";
+} from "./megalogamengine_variant_variable.js";
 
 @c.class()
 export class s_condition_if_parameters {

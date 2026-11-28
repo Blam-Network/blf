@@ -1,10 +1,10 @@
 import { c } from "@craftycodie/cstruct";
-import { k_maximum_players } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/game_options";
+import { k_maximum_players } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/game_options.js";
 import {
   s_player_configuration_from_client,
   s_player_configuration_from_host,
-} from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/players";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+} from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/players.js";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 /** 0x11E bytes. */
 export const s_blf_chunk_multiplayer_players_player = c.struct({

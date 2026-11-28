@@ -1,7 +1,7 @@
 import { c } from "@craftycodie/cstruct";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
-import { write_blffile } from "../../../blffile";
-import { s_blf_chunk_end_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_end_of_file";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
+import { write_blffile } from "../../../blffile.js";
+import { s_blf_chunk_end_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_end_of_file.js";
 
 /** Reach TU1 arena hopper stats (`arhs` 3.1). Fields after `season` are not mapped yet. */
 @blf.chunk("arhs", 3.1)

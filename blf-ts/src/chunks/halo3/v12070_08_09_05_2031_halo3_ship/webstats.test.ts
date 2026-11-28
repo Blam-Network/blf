@@ -3,31 +3,31 @@ import { describe, expect, it } from "vitest";
 import {
   read_halo3_campaign_pgcr as read_campaign_pgcr,
   read_halo3_webstats as read_webstats,
-} from "../../../../tests/lib/blf_files";
-import { e_game_engine } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/game_engine_variant";
-import { game_options } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/game_options";
-import { c_map_variant } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/saved_games/scenario_map_variant";
-import type { BLFChunk } from "../../../blf_chunk";
-import { write_blffile } from "../../../blffile";
-import { s_blf_chunk_author } from "./s_blf_chunk_author";
-import { s_blf_chunk_campaign_metagame_results } from "./s_blf_chunk_campaign_metagame_results";
-import { s_blf_chunk_campaign_metagame_results_secondary } from "./s_blf_chunk_campaign_metagame_results_secondary";
-import { s_blf_chunk_end_of_file } from "./s_blf_chunk_end_of_file";
-import { s_blf_chunk_game_local_players } from "./s_blf_chunk_game_local_players";
-import { s_blf_chunk_game_options } from "./s_blf_chunk_game_options";
-import { s_blf_chunk_game_variant } from "./s_blf_chunk_game_variant";
-import { s_blf_chunk_local_info } from "./s_blf_chunk_local_info";
+} from "../../../../tests/lib/blf_files.js";
+import { e_game_engine } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/game_engine_variant.js";
+import { game_options } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/game/game_options.js";
+import { c_map_variant } from "../../../blam/halo3/v12070_08_09_05_2031_halo3_ship/saved_games/scenario_map_variant.js";
+import type { BLFChunk } from "../../../blf_chunk.js";
+import { write_blffile } from "../../../blffile.js";
+import { s_blf_chunk_author } from "./s_blf_chunk_author.js";
+import { s_blf_chunk_campaign_metagame_results } from "./s_blf_chunk_campaign_metagame_results.js";
+import { s_blf_chunk_campaign_metagame_results_secondary } from "./s_blf_chunk_campaign_metagame_results_secondary.js";
+import { s_blf_chunk_end_of_file } from "./s_blf_chunk_end_of_file.js";
+import { s_blf_chunk_game_local_players } from "./s_blf_chunk_game_local_players.js";
+import { s_blf_chunk_game_options } from "./s_blf_chunk_game_options.js";
+import { s_blf_chunk_game_variant } from "./s_blf_chunk_game_variant.js";
+import { s_blf_chunk_local_info } from "./s_blf_chunk_local_info.js";
 import {
   e_game_results_data_type,
   s_blf_chunk_multiplayer_events,
-} from "./s_blf_chunk_multiplayer_events";
-import { s_blf_chunk_multiplayer_game_description } from "./s_blf_chunk_multiplayer_game_description";
-import { s_blf_chunk_multiplayer_machines } from "./s_blf_chunk_multiplayer_machines";
-import { s_blf_chunk_multiplayer_matchmaking_options } from "./s_blf_chunk_multiplayer_matchmaking_options";
-import { s_blf_chunk_multiplayer_players } from "./s_blf_chunk_multiplayer_players";
-import { s_blf_chunk_multiplayer_statistics } from "./s_blf_chunk_multiplayer_statistics";
-import { s_blf_chunk_multiplayer_teams } from "./s_blf_chunk_multiplayer_teams";
-import { s_blf_chunk_start_of_file } from "./s_blf_chunk_start_of_file";
+} from "./s_blf_chunk_multiplayer_events.js";
+import { s_blf_chunk_multiplayer_game_description } from "./s_blf_chunk_multiplayer_game_description.js";
+import { s_blf_chunk_multiplayer_machines } from "./s_blf_chunk_multiplayer_machines.js";
+import { s_blf_chunk_multiplayer_matchmaking_options } from "./s_blf_chunk_multiplayer_matchmaking_options.js";
+import { s_blf_chunk_multiplayer_players } from "./s_blf_chunk_multiplayer_players.js";
+import { s_blf_chunk_multiplayer_statistics } from "./s_blf_chunk_multiplayer_statistics.js";
+import { s_blf_chunk_multiplayer_teams } from "./s_blf_chunk_multiplayer_teams.js";
+import { s_blf_chunk_start_of_file } from "./s_blf_chunk_start_of_file.js";
 
 /** Offset of the first chunk with `signature`'s payload in a BLF file. */
 function payloadOffset(bytes: Uint8Array, signature: string): number {

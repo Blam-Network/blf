@@ -2,8 +2,8 @@ import { c } from "@craftycodie/cstruct";
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
-import { counted_array } from "../../memory/counted_array";
+} from "../../../../../bitstream/index.js";
+import { counted_array } from "../../memory/counted_array.js";
 @c.class()
 export class c_megalogamengine_map_permissions {
   @c.field(counted_array<number>(c.i16(), 32, "i32"), { padBefore: 4 })

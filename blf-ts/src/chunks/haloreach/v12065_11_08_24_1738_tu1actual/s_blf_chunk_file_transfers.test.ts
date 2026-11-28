@@ -1,10 +1,10 @@
 import { c } from "@craftycodie/cstruct";
 import { describe, expect, it } from "vitest";
-import { getBlfChunkMeta } from "../../../blf_chunk";
+import { getBlfChunkMeta } from "../../../blf_chunk.js";
 import {
   s_blf_chunk_file_transfers,
   s_files_user_auto_download_queue_item,
-} from "./s_blf_chunk_file_transfers";
+} from "./s_blf_chunk_file_transfers.js";
 
 function make_item(i: number): s_files_user_auto_download_queue_item {
   const item = s_files_user_auto_download_queue_item.zero();

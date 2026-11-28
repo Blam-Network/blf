@@ -1,6 +1,6 @@
 import { c } from "@craftycodie/cstruct";
-import pkg from "../../../../package.json";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
+import { version } from "../../../version.js";
 
 const k_build_number = 12_070;
 const k_build_string = "12070.08.09.05.2031.halo3_ship";
@@ -34,9 +34,10 @@ export class s_blf_chunk_author extends CStructBLFChunk(
     authorName?: string;
   }): s_blf_chunk_author {
     const chunk = new s_blf_chunk_author();
-    chunk.program_name = (
-      options?.programName ?? `blf-ts ${pkg.version}`
-    ).slice(0, 16);
+    chunk.program_name = (options?.programName ?? `blf-ts ${version}`).slice(
+      0,
+      16
+    );
     chunk.build_number = options?.buildNumber ?? k_build_number;
     chunk.build_number_sequence = options?.buildNumberSequence ?? 1;
     chunk.build_string = (options?.buildString ?? k_build_string).slice(0, 28);

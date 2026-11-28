@@ -1,14 +1,14 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
+} from "../../../../bitstream/index.js";
 import {
   type BitfieldOf,
   bitfieldFromRawQword,
   bitfieldToRawQword,
-} from "../../../../bitstream";
-import { c_game_engine_base_variant } from "./game_engine_default";
-import { c_player_traits } from "./game_engine_player_traits";
+} from "../../../../bitstream/index.js";
+import { c_game_engine_base_variant } from "./game_engine_default.js";
+import { c_player_traits } from "./game_engine_player_traits.js";
 
 export const e_game_skulls = [
   // primary (0–8)

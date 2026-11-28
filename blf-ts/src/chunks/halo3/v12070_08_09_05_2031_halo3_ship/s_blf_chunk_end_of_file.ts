@@ -1,5 +1,5 @@
 import { c } from "@craftycodie/cstruct";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 /** BLF end-of-file chunk (`_eof` 1.1). `file_size` is bytes written before this chunk. */
 @blf.chunk("_eof", 1.1)

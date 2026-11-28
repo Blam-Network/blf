@@ -1,8 +1,8 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
-import { c_player_traits } from "./game_engine_player_traits";
+} from "../../../../bitstream/index.js";
+import { c_player_traits } from "./game_engine_player_traits.js";
 
 function testBit(flags: number, bit: number): boolean {
   return (flags & (1 << bit)) !== 0;

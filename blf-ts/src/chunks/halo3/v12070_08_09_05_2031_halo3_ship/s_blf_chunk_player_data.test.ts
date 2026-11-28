@@ -1,15 +1,15 @@
 import { describe, expect, it } from "vitest";
-import { find_chunk } from "../../../blf_chunk";
-import { s_blf_chunk_odst_service_record } from "../../halo3odst/v13895_09_04_27_2201_atlas_release/s_blf_chunk_odst_service_record";
-import { s_blf_chunk_player_data as s_blf_chunk_player_data_v1 } from "../v08172_07_03_08_2240_delta/s_blf_chunk_player_data";
-import { s_blf_chunk_player_data as s_blf_chunk_player_data_v2 } from "../v10015_07_05_14_2217_delta/s_blf_chunk_player_data";
-import { s_blf_chunk_author } from "./s_blf_chunk_author";
-import { s_blf_chunk_file_transfers } from "./s_blf_chunk_file_transfers";
+import { find_chunk } from "../../../blf_chunk.js";
+import { s_blf_chunk_odst_service_record } from "../../halo3odst/v13895_09_04_27_2201_atlas_release/s_blf_chunk_odst_service_record.js";
+import { s_blf_chunk_player_data as s_blf_chunk_player_data_v1 } from "../v08172_07_03_08_2240_delta/s_blf_chunk_player_data.js";
+import { s_blf_chunk_player_data as s_blf_chunk_player_data_v2 } from "../v10015_07_05_14_2217_delta/s_blf_chunk_player_data.js";
+import { s_blf_chunk_author } from "./s_blf_chunk_author.js";
+import { s_blf_chunk_file_transfers } from "./s_blf_chunk_file_transfers.js";
 import {
   build_user_file,
   e_bungienet_user_flags,
   s_blf_chunk_player_data,
-} from "./s_blf_chunk_player_data";
+} from "./s_blf_chunk_player_data.js";
 import {
   Color,
   EliteArmour,
@@ -20,7 +20,7 @@ import {
   SpartanHelmet,
   SpartanShoulder,
   s_blf_chunk_service_record,
-} from "./s_blf_chunk_service_record";
+} from "./s_blf_chunk_service_record.js";
 
 // Expected payloads were produced by blf_lib (via @blam-network/blf_lsp) for the same inputs.
 const k_fupd_3_1 =

@@ -1,9 +1,9 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../../bitstream";
-import { e_multiplayer_team_designator } from "../game_engine_default";
-import { c_custom_variable_reference } from "./megalogamengine_references";
+} from "../../../../../bitstream/index.js";
+import { e_multiplayer_team_designator } from "../game_engine_default.js";
+import { c_custom_variable_reference } from "./megalogamengine_references.js";
 
 /** Variable replication mode (`network-state`, 2 bits). */
 export enum e_megalo_variable_network_state {

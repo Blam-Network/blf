@@ -1,5 +1,5 @@
 import { c } from "@craftycodie/cstruct";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 /** Halo 3 game results matchmaking options (`mpmo` 2.1, 0x5C bytes). */
 @blf.chunk("mpmo", 2.1)

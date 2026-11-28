@@ -2,8 +2,8 @@
 // biome-ignore-all lint/style/noNonNullAssertion: buffer indices are bounded by stride/width/height checks
 // biome-ignore-all lint/style/useForOf: CRC inner bit loop is not a simple array walk
 import { deflate } from "pako";
-import type { s_blf_chunk_auth_upload_image } from "../chunks/haloreach/v12065_11_08_24_1738_tu1actual/s_blf_chunk_auth_upload_image";
-import { BlfError } from "../error";
+import type { s_blf_chunk_auth_upload_image } from "../chunks/haloreach/v12065_11_08_24_1738_tu1actual/s_blf_chunk_auth_upload_image.js";
+import { BlfError } from "../error.js";
 
 const PNG_SIGNATURE = new Uint8Array([137, 80, 78, 71, 13, 10, 26, 10]);
 

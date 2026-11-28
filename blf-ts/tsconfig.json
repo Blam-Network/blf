@@ -1,6 +1,5 @@
 {
   "compilerOptions": {
-    "baseUrl": ".",
     "paths": {
       "@blamnetwork/blf": ["./src/index.ts"],
       "@blamnetwork/blf/helpers": ["./src/helpers/index.ts"],

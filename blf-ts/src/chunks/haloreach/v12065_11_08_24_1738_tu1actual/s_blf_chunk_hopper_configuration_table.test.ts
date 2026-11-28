@@ -6,7 +6,7 @@ import {
   s_blf_chunk_hopper_configuration_table,
   s_game_hopper_custom_category,
   s_hopper_query_configuration,
-} from "./s_blf_chunk_hopper_configuration_table";
+} from "./s_blf_chunk_hopper_configuration_table.js";
 
 describe("hopper configuration structs", () => {
   it("matches blf_lib layout sizes", () => {

@@ -1,6 +1,6 @@
 import { c } from "@craftycodie/cstruct";
-import pkg from "../../../../package.json";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
+import { version } from "../../../version.js";
 
 /** BLF author chunk (`athr` 3.1) — same layout as Halo 3: ODST Atlas. */
 @blf.chunk("athr", 3.1)
@@ -30,7 +30,7 @@ export class s_blf_chunk_author extends CStructBLFChunk(
     authorName?: string;
   }): s_blf_chunk_author {
     const chunk = new s_blf_chunk_author();
-    chunk.program_name = options?.programName ?? `blf-ts ${pkg.version}`;
+    chunk.program_name = options?.programName ?? `blf-ts ${version}`;
     chunk.build_number = options?.buildNumber ?? 0;
     chunk.build_number_sequence = options?.buildNumberSequence ?? 0;
     chunk.build_string = (options?.buildString ?? "").slice(0, 28);

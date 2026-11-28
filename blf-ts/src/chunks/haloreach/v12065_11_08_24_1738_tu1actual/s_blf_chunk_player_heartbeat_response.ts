@@ -1,6 +1,6 @@
 import { c } from "@craftycodie/cstruct";
-import { network_lsp_heartbeat_response_user_file_bitfield } from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/networking/logic/network_lsp_presence";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+import { network_lsp_heartbeat_response_user_file_bitfield } from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/networking/logic/network_lsp_presence.js";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 /** Reach TU1 LSP presence heartbeat response (`phbr` 2.1, 0x93-byte body). */
 @blf.chunk("phbr", 2.1)

@@ -1,8 +1,8 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { reach_12065_oddball_fixture } from "../../../../tests/fixtures/paths";
-import { search_for_chunk } from "../../../blf_chunk";
-import { s_blf_chunk_content_header } from "./s_blf_chunk_content_header";
+import { reach_12065_oddball_fixture } from "../../../../tests/fixtures/paths.js";
+import { search_for_chunk } from "../../../blf_chunk.js";
+import { s_blf_chunk_content_header } from "./s_blf_chunk_content_header.js";
 
 describe("s_blf_chunk_content_header", () => {
   const file = new Uint8Array(readFileSync(reach_12065_oddball_fixture));

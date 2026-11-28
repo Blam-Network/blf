@@ -1,6 +1,6 @@
 import { c } from "@craftycodie/cstruct";
-import { type BLFChunk, getBlfChunkMeta, s_blf_header } from "./blf_chunk";
-import { BlfError } from "./error";
+import { type BLFChunk, getBlfChunkMeta, s_blf_header } from "./blf_chunk.js";
+import { BlfError } from "./error.js";
 
 const HEADER_SIZE = c.sizeof(s_blf_header);
 

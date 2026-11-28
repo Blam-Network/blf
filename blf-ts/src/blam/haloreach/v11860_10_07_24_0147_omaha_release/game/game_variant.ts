@@ -1,17 +1,17 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
+} from "../../../../bitstream/index.js";
 import {
   decodeBigBitfield,
   defaultBigBitfield,
   encodeBigBitfield,
-} from "../../../../bitstream";
-import { BlfError } from "../../../../error";
-import { c_game_engine_base_variant } from "../../v12065_11_08_24_1738_tu1actual/game/game_engine_default";
-import { c_game_engine_sandbox_variant } from "../../v12065_11_08_24_1738_tu1actual/game/game_engine_sandbox";
-import { c_game_engine_survival_variant } from "../../v12065_11_08_24_1738_tu1actual/game/game_engine_survival";
-import { s_player_trait_option } from "../../v12065_11_08_24_1738_tu1actual/game/game_engine_traits";
+} from "../../../../bitstream/index.js";
+import { BlfError } from "../../../../error.js";
+import { c_game_engine_base_variant } from "../../v12065_11_08_24_1738_tu1actual/game/game_engine_default.js";
+import { c_game_engine_sandbox_variant } from "../../v12065_11_08_24_1738_tu1actual/game/game_engine_sandbox.js";
+import { c_game_engine_survival_variant } from "../../v12065_11_08_24_1738_tu1actual/game/game_engine_survival.js";
+import { s_player_trait_option } from "../../v12065_11_08_24_1738_tu1actual/game/game_engine_traits.js";
 import {
   e_game_engine_category,
   e_game_engine_type,
@@ -19,12 +19,12 @@ import {
   k_game_variant_parameter_flags,
   s_custom_game_engine_definition,
   type s_game_variant_parameter_flags,
-} from "../../v12065_11_08_24_1738_tu1actual/game/game_variant";
-import { s_game_engine_player_rating_parameters } from "../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/game_engine_player_rating_parameters";
-import { c_megalogamengine_map_permissions } from "../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_map_permissions";
-import { s_user_defined_option } from "../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_user_defined_options";
-import { c_string_table } from "../../v12065_11_08_24_1738_tu1actual/game/string_table";
-import type { s_content_item_metadata } from "../../v12065_11_08_24_1738_tu1actual/saved_games/saved_game_files";
+} from "../../v12065_11_08_24_1738_tu1actual/game/game_variant.js";
+import { s_game_engine_player_rating_parameters } from "../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/game_engine_player_rating_parameters.js";
+import { c_megalogamengine_map_permissions } from "../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_map_permissions.js";
+import { s_user_defined_option } from "../../v12065_11_08_24_1738_tu1actual/game/megalogamengine/megalogamengine_user_defined_options.js";
+import { c_string_table } from "../../v12065_11_08_24_1738_tu1actual/game/string_table.js";
+import type { s_content_item_metadata } from "../../v12065_11_08_24_1738_tu1actual/saved_games/saved_game_files.js";
 
 export {
   e_game_engine_type,

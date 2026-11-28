@@ -1,8 +1,8 @@
 import type {
   c_bitstream_reader,
   c_bitstream_writer,
-} from "../../../../bitstream";
-import { e_active_camo_setting } from "../../v12065_11_08_24_1738_tu1actual/game/game_engine_player_traits";
+} from "../../../../bitstream/index.js";
+import { e_active_camo_setting } from "../../v12065_11_08_24_1738_tu1actual/game/game_engine_player_traits.js";
 
 /**
  * Omaha Delta/Beta player traits (matches blf_lib omaha_delta

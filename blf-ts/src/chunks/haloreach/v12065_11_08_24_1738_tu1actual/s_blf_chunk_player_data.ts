@@ -1,13 +1,13 @@
 import { c } from "@craftycodie/cstruct";
-import { type BLFChunk, blf, CStructBLFChunk } from "../../../blf_chunk";
-import { write_blffile } from "../../../blffile";
-import { s_blf_chunk_end_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_end_of_file";
-import { s_blf_chunk_start_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_start_of_file";
-import { s_blf_chunk_player_data as s_blf_chunk_player_data_alpha } from "../v08516_10_02_19_1607_omaha_alpha/s_blf_chunk_player_data";
-import type { s_blf_chunk_challenge_progress } from "./s_blf_chunk_challenge_progress";
-import type { s_blf_chunk_file_transfers } from "./s_blf_chunk_file_transfers";
-import type { s_blf_chunk_service_record } from "./s_blf_chunk_service_record";
-import type { s_blf_chunk_user_messaging_data } from "./s_blf_chunk_user_messaging_data";
+import { type BLFChunk, blf, CStructBLFChunk } from "../../../blf_chunk.js";
+import { write_blffile } from "../../../blffile.js";
+import { s_blf_chunk_end_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_end_of_file.js";
+import { s_blf_chunk_start_of_file } from "../../halo3/v12070_08_09_05_2031_halo3_ship/s_blf_chunk_start_of_file.js";
+import { s_blf_chunk_player_data as s_blf_chunk_player_data_alpha } from "../v08516_10_02_19_1607_omaha_alpha/s_blf_chunk_player_data.js";
+import type { s_blf_chunk_challenge_progress } from "./s_blf_chunk_challenge_progress.js";
+import type { s_blf_chunk_file_transfers } from "./s_blf_chunk_file_transfers.js";
+import type { s_blf_chunk_service_record } from "./s_blf_chunk_service_record.js";
+import type { s_blf_chunk_user_messaging_data } from "./s_blf_chunk_user_messaging_data.js";
 
 /**
  * Wire values for {@link s_blf_chunk_player_data.bungie_user_role}. The low

@@ -19,6 +19,21 @@
   },
   "overrides": [
     {
+      "includes": ["src/**"],
+      "linter": {
+        "rules": {
+          "correctness": {
+            // Published ESM must use fully specified relative imports for
+            // Node.js ("./blf_chunk.js", "./bitstream/index.js").
+            "useImportExtensions": {
+              "level": "error",
+              "options": { "forceJsExtensions": true }
+            }
+          }
+        }
+      }
+    },
+    {
       "includes": ["src/index.ts"],
       "linter": {
         "rules": {

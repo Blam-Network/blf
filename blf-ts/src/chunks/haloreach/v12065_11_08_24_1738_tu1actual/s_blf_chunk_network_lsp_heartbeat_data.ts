@@ -2,8 +2,8 @@ import { c } from "@craftycodie/cstruct";
 import {
   s_network_lsp_heartbeat_player_data,
   s_network_lsp_heartbeat_session_data,
-} from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/networking/logic/network_lsp_presence";
-import { blf, CStructBLFChunk } from "../../../blf_chunk";
+} from "../../../blam/haloreach/v12065_11_08_24_1738_tu1actual/networking/logic/network_lsp_presence.js";
+import { blf, CStructBLFChunk } from "../../../blf_chunk.js";
 
 /** Reach TU1 LSP presence heartbeat upload (`phbt` 6.0, 0x667-byte body). */
 @blf.chunk("phbt", 6.0)

@@ -2,11 +2,11 @@ import {
   type c_bitstream_reader,
   c_bitstream_writer,
   e_bitstream_byte_order,
-} from "../../../../bitstream";
+} from "../../../../bitstream/index.js";
 import {
   runtime_data_compress,
   runtime_data_decompress,
-} from "../../../common/memory/data_compress";
+} from "../../../common/memory/data_compress.js";
 /** Halo 4 `e_language` / string-table language slots (`j < 17` in IDA). */
 export const k_language_count = 17;
 /** Null-terminated UTF-8 bytes (matches blf_lib `write_string_utf8` / `String::as_bytes()`). */

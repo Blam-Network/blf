@@ -1,6 +1,6 @@
 import { c } from "@craftycodie/cstruct";
 import { describe, expect, it } from "vitest";
-import { find_chunk, getBlfChunkMeta } from "../../../blf_chunk";
+import { find_chunk, getBlfChunkMeta } from "../../../blf_chunk.js";
 import {
   build_service_record_file,
   s_blf_chunk_service_record,
@@ -10,7 +10,7 @@ import {
   s_blf_chunk_service_record_commendation,
   s_blf_chunk_service_record_firefight_difficulty_stats,
   s_blf_chunk_service_record_matchmaking_category_stats,
-} from "./s_blf_chunk_service_record";
+} from "./s_blf_chunk_service_record.js";
 
 function make_srid(): s_blf_chunk_service_record {
   const srid = new s_blf_chunk_service_record();

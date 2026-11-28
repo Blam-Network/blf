@@ -1,10 +1,10 @@
 import { readFileSync } from "node:fs";
 import { c } from "@craftycodie/cstruct";
 import { describe, expect, it } from "vitest";
-import { reachmcc_zb_slayer_team_dmr_054_fixture } from "../../../tests/fixtures/paths";
-import { search_for_chunk } from "../../blf_chunk";
-import { BlfError } from "../../error";
-import { s_blf_chunk_fileshare_metadata } from "./s_blf_chunk_fileshare_metadata";
+import { reachmcc_zb_slayer_team_dmr_054_fixture } from "../../../tests/fixtures/paths.js";
+import { search_for_chunk } from "../../blf_chunk.js";
+import { BlfError } from "../../error.js";
+import { s_blf_chunk_fileshare_metadata } from "./s_blf_chunk_fileshare_metadata.js";
 
 /** Payload bytes after the 12-byte BLF `_fsm` header (fixture-verified). */
 const FSM_PAYLOAD_SIZE = 452;
