@@ -198,7 +198,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@craftycodie/cstruct": "^2.0.1",
+    "@craftycodie/cstruct": "^2.0.2",
     "js-sha1": "^0.7.0",
     "pako": "^2.1.0"
   },
