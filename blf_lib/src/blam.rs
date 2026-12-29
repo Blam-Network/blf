@@ -5,3 +5,4 @@ pub mod halo3odst_mcc;
 pub mod haloreach;
 pub mod halo4;
 pub mod haloreach_mcc;
+pub mod halo2;

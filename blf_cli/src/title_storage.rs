@@ -3,6 +3,7 @@ use std::path::Path;
 use filesize::PathExt;
 use blf_lib::blf::chunks::DynTitleAndBuild;
 use blf_lib::result::{BLFLibError, BLFLibResult};
+use crate::title_storage::halo2::v02_09_27_09809::v02_09_27_09809;
 use crate::title_storage::halo3::v06481_06_11_17_1330_alpha_release::v06481_06_11_17_1330_alpha_release;
 use crate::title_storage::halo3::v08117_07_03_07_1702_delta::v08117_07_03_07_1702_delta;
 use crate::title_storage::halo3::v08172_07_03_08_2240_delta::v08172_07_03_08_2240_delta;
@@ -18,6 +19,7 @@ use crate::title_storage::haloreach::v12065_11_08_24_1738_tu1actual::v12065_11_0
 use crate::title_storage::haloreach::v11860_10_07_24_0147_omaha_release::v11860_10_07_24_0147_omaha_release;
 use crate::title_storage::haloreach::v08516_10_02_19_1607_omaha_alpha::v08516_10_02_19_1607_omaha_alpha;
 
+pub mod halo2;
 pub mod halo3;
 pub mod halo3odst;
 pub mod haloreach;
@@ -43,6 +45,7 @@ fn get_title_converters() -> Vec<Box<dyn TitleConverter>> {
         Box::new(v13895_09_04_27_2201_atlas_release::default()),    // Halo 3: ODST
         Box::new(v12065_11_08_24_1738_tu1actual::default()),        // Halo: Reach (TU1)
         Box::new(v11860_10_07_24_0147_omaha_release::default()),    // Halo: Reach
+        Box::new(v02_09_27_09809::default()),                       // Halo 2 (TU5, "1.5")
 
         // Pre-Releases
         Box::new(v11856_07_08_20_2332_release::default()),          // Halo 3 (Epsilon Refresh)

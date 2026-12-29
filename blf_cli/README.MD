@@ -2,6 +2,8 @@
 # blf_cli
 
 ## Supported Titles and Versions
+- Halo 2
+  - 02.09.27.09809 (Title Update 5, "1.5")
 - Halo 3
   - 12070.08.09.05.2031.halo3_ship (Title Update 2)
 - Halo 3: ODST
