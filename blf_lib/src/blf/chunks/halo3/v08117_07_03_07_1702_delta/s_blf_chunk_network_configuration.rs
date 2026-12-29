@@ -133,9 +133,9 @@ pub struct s_bandwidth_configuration {
     pub minimum_voice_repeater_upstream_bandwidth_bps: u32,
     #[serde(with = "SerHex::<StrictCapPfx>")]
     pub minimum_voice_repeater_downstream_bandwidth_bps: u32,
-    pub unknown1: u32,
-    pub unknown2: u32,
-    pub unknown3: u32,
+    pub out_of_game_voice_minimum_bandwidth_bps: u32,
+    pub in_game_voice_minimum_bandwidth_bps: u32,
+    pub voice_channel_bandwidth_bps: u32,
 }
 
 #[derive(Clone, Default, PartialEq, Debug, Serialize, Deserialize, BinRead, BinWrite)]
@@ -359,8 +359,8 @@ pub struct s_simulation_shared_configuration {
 #[brw(big)]
 pub struct s_simulation_world_configuration {
     pub maximum_catchup_views: i32,
-    pub unknown1: i32,
-    pub unknown2: i32,
+    pub join_timeout: i32,
+    pub establishing_view_timeout: i32,
     pub pause_game_required_machines_fraction: Float32,
     pub maximum_catchup_attempts: i32,
     pub catchup_failure_timeout: i32,
@@ -419,7 +419,6 @@ pub struct s_simulation_entity_configuration {
 #[derive(Clone, Default, PartialEq, Debug, Serialize, Deserialize, BinRead, BinWrite)]
 #[brw(big)]
 pub struct s_simulation_warping_configuration {
-    // "corrective" and "predicted" may be swapped here.
     pub simulation_position_update_object_corrective_accept_tolerance: Float32,
     pub simulation_position_update_object_predicted_accept_tolerance: Float32,
     pub simulation_position_update_vehicle_corrective_accept_tolerance: Float32,
